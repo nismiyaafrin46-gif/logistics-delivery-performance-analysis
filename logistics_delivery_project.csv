@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Warehouse,Origin_City,Destination_City,Product_Category,Vehicle_Type,Delivery_Partner,Distance_KM,Promised_Delivery_Days,Actual_Delivery_Days,Delay_Days,Delivery_Status, Shipping_Cost_INR , Order_Value_INR ,Payment_Method,Customer_Rating,Delivery_Date,Delivery_Performance,Delivery_Cost_Category,Order_Value_Category,Delivery_Efficiency
+ORD0001,01/27/2026,WH-Chennai,Coimbatore,Delhi,Clothing,Truck,Partner B,535,3,3,0,Delivered,1201.76,19705.09,Card,1,01/30/2026,delayed,high cost,high cost,efficient
+ORD0002,10/06/2026,WH-Delhi,Coimbatore,Delhi,Beauty,Van,In-house,492,2,3,1,Delivered,477.78,20733.87,UPI,1,10/09/2026,delayed,normal cost,high cost,inefficient
+ORD0003,05/14/2026,WH-Chennai,Madurai,Kolkata,Groceries,Bike,Partner A,938,4,4,0,Delivered,1780.79,18682.86,Prepaid,1,05/18/2026,delayed,high cost,high cost,efficient
+ORD0004,05/21/2026,WH-Delhi,Coimbatore,Bengaluru,Electronics,Van,In-house,564,2,3,1,Delayed,893.94,20858.79,UPI,3,05/24/2026,delayed,normal cost,high cost,not completed
+ORD0005,09/10/2026,WH-Hyderabad,Mumbai,Ahmedabad,Beauty,Van,In-house,356,1,2,1,Delivered,805.45,16705.06,Prepaid,1,09/12/2026,delayed,normal cost,high cost,inefficient
+ORD0006,06/20/2026,WH-Chennai,Chennai,Hyderabad,Electronics,Van,Partner A,306,2,2,0,Delivered,692.15,15959.28,UPI,4,06/22/2026,delayed,normal cost,high cost,efficient
+ORD0007,04/15/2026,WH-Delhi,Pune,Ahmedabad,Electronics,Van,Partner C,269,2,3,1,Delayed,396.98,7516.45,Prepaid,2,04/18/2026,delayed,normal cost,normal cost,not completed
+ORD0008,07/19/2026,WH-Mumbai,Pune,Mumbai,Beauty,Bike,In-house,510,2,2,0,Delivered,1018.29,11681.46,Prepaid,3,07/21/2026,delayed,high cost,high cost,efficient
+ORD0009,05/29/2026,WH-Mumbai,Pune,Bengaluru,Furniture,Bike,Partner B,466,3,4,1,Delivered,454.68,24056.97,Prepaid,2,06/02/2026,delayed,normal cost,high cost,inefficient
+ORD0010,10/18/2026,WH-Chennai,Hyderabad,Madurai,Beauty,Van,In-house,324,1,1,0,Delivered,803.95,11530.46,Prepaid,3,10/19/2026,delayed,normal cost,high cost,efficient
+ORD0011,05/19/2026,WH-Chennai,Madurai,Chennai,Clothing,Van,Partner A,914,4,2,-2,Delivered,1729.53,2340,UPI,4,05/21/2026,delayed,high cost,normal cost,efficient
+ORD0012,04/09/2026,WH-Hyderabad,Kolkata,Bengaluru,Electronics,Van,In-house,818,4,3,1,Returned,1460.62,8835.03,Card,2,09/05/2026,returned,high cost,normal cost,not completed
+ORD0013,05/25/2026,WH-Hyderabad,Pune,Madurai,Electronics,Van,Partner A,92,1,1,0,Delivered,233.82,11968.86,Card,5,05/26/2026,delayed,normal cost,high cost,efficient
+ORD0014,03/27/2026,WH-Bengaluru,Chennai,Pune,Clothing,Truck,In-house,994,4,5,1,Delivered,1966.75,7210.54,Prepaid,3,04/01/2026,delayed,high cost,normal cost,inefficient
+ORD0015,02/02/2026,WH-Hyderabad,Kolkata,Ahmedabad,Clothing,Bike,Partner A,1171,4,7,3,Delivered,2506.56,20254.22,Cash on Delivery,4,02/09/2026,delayed,high cost,high cost,inefficient
+ORD0016,09/29/2026,WH-Hyderabad,Hyderabad,Ahmedabad,Clothing,Bike,In-house,1125,4,6,2,Delivered,2527.83,18778.05,Card,3,10/05/2026,delayed,high cost,high cost,inefficient
+ORD0017,04/05/2026,WH-Chennai,Chennai,Coimbatore,Furniture,Van,In-house,413,2,3,1,Delayed,553.37,23436.13,UPI,5,04/08/2026,delayed,normal cost,high cost,not completed
+ORD0018,08/13/2026,WH-Bengaluru,Bengaluru,Pune,Clothing,Truck,In-house,725,3,1,-2,Delivered,1840.28,12643.34,UPI,2,08/14/2026,delayed,high cost,high cost,efficient
+ORD0019,02/09/2026,WH-Chennai,Chennai,Coimbatore,Electronics,Van,Partner B,1164,5,6,1,Delivered,1290.12,20152.08,UPI,3,02/15/2026,delayed,high cost,high cost,inefficient
+ORD0020,06/20/2026,WH-Delhi,Ahmedabad,Chennai,Furniture,Bike,Partner A,486,2,2,0,Delivered,611.86,23139.01,Card,4,06/22/2026,delayed,normal cost,high cost,efficient
+ORD0021,02/01/2026,WH-Delhi,Coimbatore,Bengaluru,Groceries,Truck,Partner A,903,3,1,-2,Delivered,2001.87,11817.69,Card,2,02/02/2026,delayed,high cost,high cost,efficient
+ORD0022,03/17/2026,WH-Bengaluru,Coimbatore,Pune,Books,Van,Partner B,290,2,3,1,Delayed,486.4,9511.06,UPI,5,03/20/2026,delayed,normal cost,normal cost,not completed
+ORD0023,05/17/2026,WH-Chennai,Delhi,Hyderabad,Clothing,Van,Partner B,333,2,3,1,Delivered,350.78,14962.23,Prepaid,5,05/20/2026,delayed,normal cost,high cost,inefficient
+ORD0024,10/02/2026,WH-Delhi,Ahmedabad,Delhi,Groceries,Bike,In-house,211,1,1,0,Delivered,202.57,4572.38,Prepaid,1,10/03/2026,delayed,normal cost,normal cost,efficient
+ORD0025,04/29/2026,WH-Chennai,Madurai,Hyderabad,Furniture,Truck,Partner C,1182,5,5,0,Delivered,1327.1,6109.44,Prepaid,2,05/04/2026,delayed,high cost,normal cost,efficient
+ORD0026,01/03/2026,WH-Hyderabad,Mumbai,Ahmedabad,Electronics,Bike,Partner C,636,3,6,3,Delayed,587.36,21128.48,Card,1,01/09/2026,delayed,normal cost,high cost,not completed
+ORD0027,08/22/2026,WH-Chennai,Kolkata,Delhi,Beauty,Bike,Partner A,745,3,4,1,Delivered,1642.62,11704.28,UPI,1,08/26/2026,delayed,high cost,high cost,inefficient
+ORD0028,05/11/2026,WH-Bengaluru,Pune,Bengaluru,Furniture,Bike,Partner A,509,2,1,1,Returned,719.65,17222.15,Cash on Delivery,2,09/02/2026,returned,normal cost,high cost,not completed
+ORD0029,09/14/2026,WH-Hyderabad,Pune,Coimbatore,Groceries,Van,Partner C,404,2,3,1,Delivered,728.67,15914.71,Card,4,09/17/2026,delayed,normal cost,high cost,inefficient
+ORD0030,07/28/2026,WH-Hyderabad,Delhi,Madurai,Electronics,Van,In-house,1104,4,7,3,Delayed,1011.38,23414.51,UPI,3,08/04/2026,delayed,high cost,high cost,not completed
+ORD0031,05/14/2026,WH-Mumbai,Coimbatore,Ahmedabad,Beauty,Truck,In-house,958,4,4,0,Delivered,1809.09,4489.46,Prepaid,3,05/18/2026,delayed,high cost,normal cost,efficient
+ORD0032,06/06/2026,WH-Mumbai,Coimbatore,Kolkata,Beauty,Van,Partner A,1106,5,6,1,Delivered,1079.32,3148.31,Card,5,06/12/2026,delayed,high cost,normal cost,inefficient
+ORD0033,03/04/2026,WH-Mumbai,Kolkata,Coimbatore,Furniture,Truck,Partner B,410,2,4,2,Delivered,641.16,4150.89,Cash on Delivery,2,03/08/2026,delayed,normal cost,normal cost,inefficient
+ORD0034,04/25/2026,WH-Delhi,Bengaluru,Coimbatore,Furniture,Truck,Partner B,223,2,5,3,Delivered,433.78,24669.13,Cash on Delivery,2,04/30/2026,delayed,normal cost,high cost,inefficient
+ORD0035,09/21/2026,WH-Hyderabad,Kolkata,Bengaluru,Furniture,Van,Partner B,159,1,1,0,Delivered,414.41,7560.14,Cash on Delivery,1,09/22/2026,delayed,normal cost,normal cost,efficient
+ORD0036,10/03/2026,WH-Chennai,Coimbatore,Madurai,Electronics,Truck,Partner C,661,3,4,1,Delayed,1538.12,2883.88,Prepaid,5,10/07/2026,delayed,high cost,normal cost,not completed
+ORD0037,03/15/2026,WH-Delhi,Hyderabad,Delhi,Electronics,Van,In-house,184,2,3,1,Delayed,220.11,384.39,UPI,5,03/18/2026,delayed,normal cost,normal cost,not completed
+ORD0038,03/13/2026,WH-Mumbai,Hyderabad,Madurai,Electronics,Truck,Partner C,305,2,1,-1,Delivered,710.48,20990.01,UPI,3,03/14/2026,delayed,normal cost,high cost,efficient
+ORD0039,06/14/2026,WH-Chennai,Kolkata,Chennai,Electronics,Bike,Partner B,1024,3,2,-1,Delivered,1987.6,24510.07,Prepaid,1,06/16/2026,delayed,high cost,high cost,efficient
+ORD0040,01/13/2026,WH-Chennai,Hyderabad,Madurai,Beauty,Bike,In-house,559,3,4,1,Delivered,1357.62,11599.38,Prepaid,3,01/17/2026,delayed,high cost,high cost,inefficient
+ORD0041,03/16/2026,WH-Delhi,Ahmedabad,Pune,Clothing,Van,Partner B,372,2,2,0,Delivered,434.27,12831.73,Card,4,03/18/2026,delayed,normal cost,high cost,efficient
+ORD0042,02/10/2026,WH-Chennai,Ahmedabad,Hyderabad,Clothing,Van,Partner B,125,1,1,0,Delivered,255.01,10367.38,UPI,5,02/11/2026,delayed,normal cost,high cost,efficient
+ORD0043,03/31/2026,WH-Chennai,Pune,Delhi,Groceries,Bike,Partner A,577,3,4,1,Delivered,1074.47,16397.72,UPI,3,04/04/2026,delayed,high cost,high cost,inefficient
+ORD0044,05/10/2026,WH-Delhi,Delhi,Kolkata,Groceries,Van,Partner B,639,3,4,1,Delivered,1527.84,12714.91,Card,3,05/14/2026,delayed,high cost,high cost,inefficient
+ORD0045,04/26/2026,WH-Hyderabad,Pune,Chennai,Beauty,Bike,Partner C,152,2,3,1,Delivered,227.74,4531.61,Prepaid,1,04/29/2026,delayed,normal cost,normal cost,inefficient
+ORD0046,09/06/2026,WH-Mumbai,Coimbatore,Madurai,Groceries,Bike,Partner B,507,4,5,1,Delivered,704.42,23971.12,Prepaid,4,09/11/2026,delayed,normal cost,high cost,inefficient
+ORD0047,02/13/2026,WH-Bengaluru,Coimbatore,Kolkata,Beauty,Van,In-house,474,3,6,3,Delivered,543.75,4356.19,UPI,2,02/19/2026,delayed,normal cost,normal cost,inefficient
+ORD0048,09/09/2026,WH-Delhi,Madurai,Ahmedabad,Electronics,Van,Partner A,787,4,3,-1,Delivered,1641.46,10986.03,Prepaid,2,09/12/2026,delayed,high cost,high cost,efficient
+ORD0049,10/10/2026,WH-Hyderabad,Chennai,Kolkata,Books,Bike,Partner A,291,2,3,1,Delivered,280.31,6280.77,Cash on Delivery,3,10/13/2026,delayed,normal cost,normal cost,inefficient
+ORD0050,07/21/2026,WH-Delhi,Coimbatore,Kolkata,Electronics,Van,Partner A,743,3,5,2,Delivered,1666.76,12193.67,Cash on Delivery,3,07/26/2026,delayed,high cost,high cost,inefficient
+ORD0051,04/02/2026,WH-Bengaluru,Delhi,Bengaluru,Books,Bike,Partner A,1023,4,4,0,Delivered,1444.22,22954.11,Prepaid,3,04/06/2026,delayed,high cost,high cost,efficient
+ORD0052,02/27/2026,WH-Delhi,Hyderabad,Chennai,Books,Van,In-house,736,3,2,0,Cancelled,604.35,7131.05,UPI,3,06/04/2026,cancelled,normal cost,normal cost,not completed
+ORD0053,07/06/2026,WH-Hyderabad,Madurai,Pune,Beauty,Truck,Partner B,1182,5,6,1,Delivered,2533.76,21703.34,Card,4,07/12/2026,delayed,high cost,high cost,inefficient
+ORD0054,10/16/2026,WH-Delhi,Kolkata,Mumbai,Beauty,Truck,In-house,1165,4,5,1,Delivered,1636.73,3315.78,UPI,4,10/21/2026,delayed,high cost,normal cost,inefficient
+ORD0055,10/23/2026,WH-Bengaluru,Madurai,Pune,Books,Van,Partner B,400,2,3,1,Delivered,737.71,20100.98,Prepaid,1,10/26/2026,delayed,normal cost,high cost,inefficient
+ORD0056,10/13/2026,WH-Bengaluru,Chennai,Pune,Furniture,Van,Partner B,144,2,2,0,Delivered,361.81,20071.57,Card,4,10/15/2026,delayed,normal cost,high cost,efficient
+ORD0057,09/15/2026,WH-Delhi,Pune,Chennai,Furniture,Van,In-house,1143,4,6,2,Delivered,2620.41,16872.42,Cash on Delivery,4,09/21/2026,delayed,high cost,high cost,inefficient
+ORD0058,09/28/2026,WH-Delhi,Hyderabad,Coimbatore,Furniture,Van,In-house,715,2,4,2,Cancelled,683.59,8712.69,Prepaid,4,11/08/2026,cancelled,normal cost,normal cost,not completed
+ORD0059,07/11/2026,WH-Chennai,Hyderabad,Coimbatore,Clothing,Bike,Partner A,498,2,2,0,Delivered,887.51,9961.14,UPI,5,07/13/2026,delayed,normal cost,normal cost,efficient
+ORD0060,04/20/2026,WH-Bengaluru,Chennai,Bengaluru,Clothing,Bike,Partner A,431,2,3,1,Delivered,588.23,10654.45,UPI,5,04/23/2026,delayed,normal cost,high cost,inefficient
+ORD0061,04/15/2026,WH-Chennai,Madurai,Mumbai,Clothing,Bike,Partner C,293,2,2,0,Delivered,534.35,16422.62,UPI,3,04/17/2026,delayed,normal cost,high cost,efficient
+ORD0062,02/16/2026,WH-Delhi,Mumbai,Madurai,Clothing,Van,Partner B,16,2,3,1,Delayed,103.12,12037.37,UPI,4,02/19/2026,delayed,normal cost,high cost,not completed
+ORD0063,03/22/2026,WH-Bengaluru,Coimbatore,Pune,Groceries,Van,In-house,234,2,5,3,Delivered,447.76,10966.07,Card,4,03/27/2026,delayed,normal cost,high cost,inefficient
+ORD0064,01/13/2026,WH-Bengaluru,Chennai,Mumbai,Electronics,Van,Partner A,693,3,2,-1,Delivered,625.14,3012.11,Cash on Delivery,3,01/15/2026,delayed,normal cost,normal cost,efficient
+ORD0065,10/21/2026,WH-Hyderabad,Mumbai,Delhi,Clothing,Van,In-house,482,2,2,0,Delivered,418.41,12827.14,Card,1,10/23/2026,delayed,normal cost,high cost,efficient
+ORD0066,08/23/2026,WH-Hyderabad,Pune,Madurai,Clothing,Bike,In-house,643,3,5,2,Delivered,1231.97,5899.26,Cash on Delivery,3,08/28/2026,delayed,high cost,normal cost,inefficient
+ORD0067,09/17/2026,WH-Chennai,Coimbatore,Bengaluru,Electronics,Bike,In-house,193,1,2,1,Delivered,231.89,1024.27,Prepaid,5,09/19/2026,delayed,normal cost,normal cost,inefficient
+ORD0068,06/20/2026,WH-Hyderabad,Hyderabad,Kolkata,Books,Bike,Partner C,830,3,5,1,Returned,845.63,19380.2,UPI,5,11/04/2026,returned,normal cost,high cost,not completed
+ORD0069,05/17/2026,WH-Chennai,Ahmedabad,Delhi,Books,Van,Partner B,1093,5,5,0,Delivered,2330.12,15118.16,Cash on Delivery,5,05/22/2026,delayed,high cost,high cost,efficient
+ORD0070,09/16/2026,WH-Mumbai,Chennai,Coimbatore,Furniture,Bike,In-house,425,2,2,0,Delivered,866.12,8099.54,UPI,4,09/18/2026,delayed,normal cost,normal cost,efficient
+ORD0071,02/13/2026,WH-Delhi,Kolkata,Coimbatore,Clothing,Van,Partner C,86,2,3,1,Delayed,142.62,24828.84,Prepaid,1,02/16/2026,delayed,normal cost,high cost,not completed
+ORD0072,05/05/2026,WH-Delhi,Delhi,Bengaluru,Groceries,Bike,In-house,752,3,3,0,Delivered,1409.77,20947.07,Prepaid,3,05/08/2026,delayed,high cost,high cost,efficient
+ORD0073,09/20/2026,WH-Hyderabad,Madurai,Hyderabad,Furniture,Van,Partner A,749,3,6,3,Delivered,1528.42,14281.71,UPI,5,09/26/2026,delayed,high cost,high cost,inefficient
+ORD0074,10/10/2026,WH-Mumbai,Chennai,Bengaluru,Books,Van,Partner A,959,4,7,3,Delivered,1395.28,17143.89,Card,1,10/17/2026,delayed,high cost,high cost,inefficient
+ORD0075,03/01/2026,WH-Mumbai,Ahmedabad,Coimbatore,Books,Bike,Partner A,1181,4,5,1,Delivered,2625.19,9631.55,UPI,3,03/06/2026,delayed,high cost,normal cost,inefficient
+ORD0076,10/12/2026,WH-Delhi,Delhi,Mumbai,Books,Truck,Partner C,139,1,4,3,Delivered,280.6,18654.11,Prepaid,4,10/16/2026,delayed,normal cost,high cost,inefficient
+ORD0077,08/04/2026,WH-Bengaluru,Ahmedabad,Coimbatore,Groceries,Bike,Partner B,760,3,3,0,Delivered,1095.61,15143.93,UPI,2,08/07/2026,delayed,high cost,high cost,efficient
+ORD0078,04/19/2026,WH-Hyderabad,Mumbai,Coimbatore,Electronics,Bike,Partner B,170,2,4,2,Delivered,224.4,2698.38,Card,2,04/23/2026,delayed,normal cost,normal cost,inefficient
+ORD0079,03/02/2026,WH-Bengaluru,Ahmedabad,Bengaluru,Furniture,Van,In-house,582,3,3,0,Delivered,963.79,23993.48,Prepaid,2,03/05/2026,delayed,normal cost,high cost,efficient
+ORD0080,02/10/2026,WH-Hyderabad,Hyderabad,Mumbai,Electronics,Truck,Partner C,922,4,4,0,Delivered,2274.13,2027.6,Card,5,02/14/2026,delayed,high cost,normal cost,efficient
+ORD0081,01/30/2026,WH-Bengaluru,Madurai,Coimbatore,Furniture,Van,In-house,896,3,4,1,Delivered,951.39,21335.35,Prepaid,5,02/03/2026,delayed,normal cost,high cost,inefficient
+ORD0082,09/08/2026,WH-Mumbai,Pune,Chennai,Furniture,Van,In-house,916,4,6,2,Delivered,2116.64,2734.79,Prepaid,5,09/14/2026,delayed,high cost,normal cost,inefficient
+ORD0083,05/05/2026,WH-Delhi,Chennai,Delhi,Clothing,Van,Partner C,234,2,2,0,Delivered,378.78,13388.55,Card,1,05/07/2026,delayed,normal cost,high cost,efficient
+ORD0084,01/23/2026,WH-Delhi,Madurai,Chennai,Groceries,Van,Partner A,936,4,7,3,Delivered,1426.68,3510.93,UPI,3,01/30/2026,delayed,high cost,normal cost,inefficient
+ORD0085,10/13/2026,WH-Hyderabad,Bengaluru,Hyderabad,Furniture,Bike,In-house,456,3,4,1,Delivered,446.41,22942,Prepaid,5,10/17/2026,delayed,normal cost,high cost,inefficient
+ORD0086,06/08/2026,WH-Chennai,Delhi,Kolkata,Beauty,Truck,Partner B,237,1,1,0,Delivered,362.49,23036.48,Cash on Delivery,4,06/09/2026,delayed,normal cost,high cost,efficient
+ORD0087,08/27/2026,WH-Chennai,Kolkata,Delhi,Beauty,Van,In-house,79,1,4,3,Delivered,194.12,16065.59,Card,5,08/31/2026,delayed,normal cost,high cost,inefficient
+ORD0088,04/30/2026,WH-Chennai,Pune,Madurai,Groceries,Bike,Partner B,168,2,3,1,Delivered,243.75,18222.96,Card,2,05/03/2026,delayed,normal cost,high cost,inefficient
+ORD0089,05/22/2026,WH-Hyderabad,Kolkata,Ahmedabad,Groceries,Bike,Partner B,638,3,1,1,Cancelled,525.26,11378.41,Card,3,05/06/2026,cancelled,normal cost,high cost,not completed
+ORD0090,06/09/2026,WH-Bengaluru,Coimbatore,Delhi,Clothing,Truck,Partner A,219,2,2,2,Returned,438.39,14155.02,UPI,2,09/08/2026,returned,normal cost,high cost,not completed
+ORD0091,05/06/2026,WH-Bengaluru,Bengaluru,Kolkata,Groceries,Van,Partner A,492,2,3,1,Delivered,501.12,16770.38,Prepaid,5,05/09/2026,delayed,normal cost,high cost,inefficient
+ORD0092,08/30/2026,WH-Mumbai,Bengaluru,Hyderabad,Books,Truck,In-house,937,4,3,2,Returned,1229.19,3681.7,Prepaid,4,05/07/2026,returned,high cost,normal cost,not completed
+ORD0093,08/11/2026,WH-Hyderabad,Hyderabad,Ahmedabad,Furniture,Van,Partner C,657,4,4,0,Delivered,1238.5,8182.16,Prepaid,4,08/15/2026,delayed,high cost,normal cost,efficient
+ORD0094,01/07/2026,WH-Bengaluru,Delhi,Mumbai,Books,Van,Partner A,846,4,4,0,Delivered,1900.4,8224.84,Card,5,01/11/2026,delayed,high cost,normal cost,efficient
+ORD0095,08/31/2026,WH-Mumbai,Hyderabad,Pune,Books,Truck,Partner C,1097,5,5,0,Delivered,2328.93,19124.1,UPI,5,09/05/2026,delayed,high cost,high cost,efficient
+ORD0096,07/13/2026,WH-Mumbai,Kolkata,Hyderabad,Clothing,Van,Partner A,377,2,1,-1,Delivered,866.91,21549.11,Prepaid,3,07/14/2026,delayed,normal cost,high cost,efficient
+ORD0097,02/10/2026,WH-Bengaluru,Madurai,Hyderabad,Electronics,Van,In-house,179,2,4,-1,Returned,263.91,4060.6,Card,2,12/01/2026,returned,normal cost,normal cost,not completed
+ORD0098,03/28/2026,WH-Hyderabad,Ahmedabad,Delhi,Clothing,Bike,Partner B,97,1,1,0,Delivered,212.3,3018.16,Card,2,03/29/2026,delayed,normal cost,normal cost,efficient
+ORD0099,06/15/2026,WH-Hyderabad,Hyderabad,Delhi,Beauty,Van,Partner C,364,2,5,3,Delivered,654.39,2606.18,Card,2,06/20/2026,delayed,normal cost,normal cost,inefficient
+ORD0100,02/23/2026,WH-Chennai,Pune,Bengaluru,Clothing,Van,Partner A,75,2,3,1,Delayed,237.21,10562.48,Card,4,02/26/2026,delayed,normal cost,high cost,not completed
+ORD0101,05/28/2026,WH-Mumbai,Hyderabad,Ahmedabad,Electronics,Truck,In-house,332,2,1,-1,Delivered,668.7,1921.08,Prepaid,5,05/29/2026,delayed,normal cost,normal cost,efficient
+ORD0102,01/30/2026,WH-Hyderabad,Chennai,Pune,Electronics,Truck,In-house,788,3,2,-1,Delivered,1789.26,13588.81,Card,1,02/01/2026,delayed,high cost,high cost,efficient
+ORD0103,08/10/2026,WH-Chennai,Delhi,Hyderabad,Beauty,Van,Partner B,403,2,3,1,Delivered,614.15,5674.93,Cash on Delivery,4,08/13/2026,delayed,normal cost,normal cost,inefficient
+ORD0104,04/12/2026,WH-Delhi,Bengaluru,Hyderabad,Beauty,Truck,Partner A,222,2,5,2,Cancelled,537.05,11356.06,Prepaid,1,10/12/2026,cancelled,normal cost,high cost,not completed
+ORD0105,10/14/2026,WH-Hyderabad,Madurai,Pune,Books,Bike,Partner B,243,3,4,1,Delivered,439.09,13884.99,UPI,2,10/18/2026,delayed,normal cost,high cost,inefficient
+ORD0106,01/15/2026,WH-Bengaluru,Ahmedabad,Delhi,Groceries,Bike,Partner A,456,2,2,0,Delivered,994.99,14140.27,UPI,1,01/17/2026,delayed,normal cost,high cost,efficient
+ORD0107,05/16/2026,WH-Delhi,Delhi,Kolkata,Electronics,Bike,In-house,817,3,3,0,Delivered,1504.53,4506.02,Card,2,05/19/2026,delayed,high cost,normal cost,efficient
+ORD0108,10/08/2026,WH-Chennai,Pune,Chennai,Clothing,Van,In-house,418,2,2,0,Delivered,524.73,2704.14,UPI,1,10/10/2026,delayed,normal cost,normal cost,efficient
+ORD0109,07/15/2026,WH-Mumbai,Madurai,Bengaluru,Furniture,Van,In-house,394,2,4,2,Delivered,764.7,5333.41,Prepaid,2,07/19/2026,delayed,normal cost,normal cost,inefficient
+ORD0110,02/02/2026,WH-Bengaluru,Chennai,Hyderabad,Furniture,Bike,Partner C,560,3,1,-2,Delivered,1207.46,13270,UPI,1,02/03/2026,delayed,high cost,high cost,efficient
+ORD0111,05/21/2026,WH-Hyderabad,Ahmedabad,Chennai,Beauty,Truck,In-house,699,3,3,0,Delivered,1210.93,24279.4,Cash on Delivery,5,05/24/2026,delayed,high cost,high cost,efficient
+ORD0112,02/08/2026,WH-Delhi,Kolkata,Hyderabad,Clothing,Bike,Partner C,272,2,1,1,Returned,391.25,10364.57,UPI,4,12/14/2026,returned,normal cost,high cost,not completed
+ORD0113,10/07/2026,WH-Chennai,Coimbatore,Mumbai,Clothing,Van,Partner A,931,3,3,0,Delivered,1774.31,13971.38,Cash on Delivery,3,10/10/2026,delayed,high cost,high cost,efficient
+ORD0114,04/02/2026,WH-Delhi,Bengaluru,Delhi,Beauty,Van,In-house,872,4,4,0,Delivered,1072,20713.05,UPI,3,04/06/2026,delayed,high cost,high cost,efficient
+ORD0115,01/16/2026,WH-Delhi,Kolkata,Ahmedabad,Groceries,Truck,Partner A,1019,4,2,-2,Delivered,915.07,17090.37,Prepaid,1,01/18/2026,delayed,normal cost,high cost,efficient
+ORD0116,03/13/2026,WH-Chennai,Pune,Bengaluru,Books,Bike,Partner B,567,3,2,-1,Delivered,791.49,14235.68,Card,2,03/15/2026,delayed,normal cost,high cost,efficient
+ORD0117,05/29/2026,WH-Hyderabad,Hyderabad,Delhi,Books,Truck,Partner C,300,1,2,1,Delivered,648.08,21984.15,Prepaid,2,05/31/2026,delayed,normal cost,high cost,inefficient
+ORD0118,07/11/2026,WH-Chennai,Ahmedabad,Kolkata,Electronics,Van,Partner A,735,3,4,1,Delayed,1587.54,20983.49,Prepaid,3,07/15/2026,delayed,high cost,high cost,not completed
+ORD0119,01/08/2026,WH-Bengaluru,Ahmedabad,Pune,Groceries,Van,In-house,615,3,3,0,Delivered,904.38,15563.19,UPI,5,01/11/2026,delayed,normal cost,high cost,efficient
+ORD0120,05/15/2026,WH-Delhi,Bengaluru,Kolkata,Furniture,Bike,In-house,238,2,3,1,Delayed,528.91,24366.82,Cash on Delivery,5,05/18/2026,delayed,normal cost,high cost,not completed
+ORD0121,07/10/2026,WH-Bengaluru,Mumbai,Pune,Groceries,Bike,Partner A,173,1,2,1,Returned,438.06,1249.88,Card,3,10/13/2026,returned,normal cost,normal cost,not completed
+ORD0122,01/14/2026,WH-Hyderabad,Mumbai,Ahmedabad,Books,Bike,In-house,918,3,3,0,Delivered,920.68,13488.73,Card,4,01/17/2026,delayed,normal cost,high cost,efficient
+ORD0123,10/24/2026,WH-Bengaluru,Chennai,Hyderabad,Furniture,Bike,In-house,1163,5,3,1,Cancelled,1035.51,21715.75,Card,2,11/14/2026,cancelled,high cost,high cost,not completed
+ORD0124,07/05/2026,WH-Delhi,Madurai,Mumbai,Clothing,Bike,Partner B,1133,5,5,0,Delivered,2559.51,24302.14,UPI,3,07/10/2026,delayed,high cost,high cost,efficient
+ORD0125,04/26/2026,WH-Bengaluru,Hyderabad,Pune,Groceries,Bike,In-house,246,2,1,-1,Delivered,393.75,23284.44,UPI,5,04/27/2026,delayed,normal cost,high cost,efficient
+ORD0126,03/26/2026,WH-Bengaluru,Ahmedabad,Coimbatore,Books,Van,Partner C,274,2,2,0,Delivered,294.68,4051.65,Prepaid,5,03/28/2026,delayed,normal cost,normal cost,efficient
+ORD0127,10/01/2026,WH-Hyderabad,Hyderabad,Delhi,Furniture,Bike,Partner B,797,4,3,-1,Delivered,1763.72,23733.87,UPI,3,10/04/2026,delayed,high cost,high cost,efficient
+ORD0128,07/06/2026,WH-Delhi,Ahmedabad,Coimbatore,Groceries,Van,Partner A,463,3,3,0,Delivered,918.23,16903.12,Cash on Delivery,1,07/09/2026,delayed,normal cost,high cost,efficient
+ORD0129,02/20/2026,WH-Hyderabad,Coimbatore,Ahmedabad,Clothing,Bike,Partner A,919,2,2,0,Delivered,1472.25,11057.52,UPI,5,02/22/2026,delayed,high cost,high cost,efficient
+ORD0130,10/19/2026,WH-Mumbai,Chennai,Coimbatore,Furniture,Bike,Partner B,718,3,4,1,Delayed,1110.07,22444.7,Card,1,10/23/2026,delayed,high cost,high cost,not completed
+ORD0131,07/14/2026,WH-Hyderabad,Coimbatore,Madurai,Groceries,Van,Partner C,1086,5,8,3,Delivered,1482.08,16647.61,UPI,3,07/22/2026,delayed,high cost,high cost,inefficient
+ORD0132,07/08/2026,WH-Mumbai,Madurai,Mumbai,Furniture,Van,Partner A,614,3,4,1,Delayed,646.7,5164.95,UPI,2,07/12/2026,delayed,normal cost,normal cost,not completed
+ORD0133,03/23/2026,WH-Bengaluru,Delhi,Chennai,Books,Bike,In-house,133,2,3,1,Delivered,247.8,22099.93,Prepaid,4,03/26/2026,delayed,normal cost,high cost,inefficient
+ORD0134,08/25/2026,WH-Chennai,Pune,Madurai,Groceries,Bike,In-house,189,1,2,1,Delivered,393.83,1980.81,UPI,1,08/27/2026,delayed,normal cost,normal cost,inefficient
+ORD0135,09/02/2026,WH-Bengaluru,Hyderabad,Delhi,Beauty,Bike,Partner A,536,2,3,1,Delivered,836.17,9953.49,Prepaid,1,09/05/2026,delayed,normal cost,normal cost,inefficient
+ORD0136,04/20/2026,WH-Bengaluru,Bengaluru,Chennai,Books,Bike,Partner A,535,2,4,0,Cancelled,1255.34,12573.81,UPI,1,06/04/2026,cancelled,high cost,high cost,not completed
+ORD0137,05/22/2026,WH-Mumbai,Kolkata,Mumbai,Groceries,Truck,Partner B,1070,4,4,0,Delivered,912.75,12060.72,Prepaid,3,05/26/2026,delayed,normal cost,high cost,efficient
+ORD0138,06/15/2026,WH-Bengaluru,Kolkata,Madurai,Electronics,Bike,Partner B,1188,4,4,0,Delivered,2875.75,21854.57,Card,4,06/19/2026,delayed,high cost,high cost,efficient
+ORD0139,09/04/2026,WH-Chennai,Kolkata,Delhi,Furniture,Bike,Partner A,1128,4,5,1,Delayed,1198.89,1684.15,Prepaid,2,09/09/2026,delayed,high cost,normal cost,not completed
+ORD0140,07/24/2026,WH-Delhi,Kolkata,Bengaluru,Clothing,Truck,In-house,892,3,3,0,Delivered,971.78,17023.29,Card,2,07/27/2026,delayed,normal cost,high cost,efficient
+ORD0141,06/18/2026,WH-Bengaluru,Hyderabad,Chennai,Beauty,Van,In-house,524,2,1,-1,Delivered,783.81,20919.36,UPI,4,06/19/2026,delayed,normal cost,high cost,efficient
+ORD0142,10/26/2026,WH-Hyderabad,Madurai,Chennai,Clothing,Van,Partner B,262,1,1,0,Delivered,439.44,18740.13,Prepaid,3,10/27/2026,delayed,normal cost,high cost,efficient
+ORD0143,05/11/2026,WH-Delhi,Pune,Coimbatore,Electronics,Van,Partner B,1037,5,6,1,Delivered,1516.97,23102.84,Cash on Delivery,5,05/17/2026,delayed,high cost,high cost,inefficient
+ORD0144,01/30/2026,WH-Bengaluru,Pune,Delhi,Clothing,Bike,Partner A,170,1,1,0,Delivered,384.06,22713.22,Prepaid,1,01/31/2026,delayed,normal cost,high cost,efficient
+ORD0145,03/24/2026,WH-Bengaluru,Bengaluru,Chennai,Groceries,Van,In-house,1134,4,5,1,Delivered,941.5,4258.05,Cash on Delivery,5,03/29/2026,delayed,normal cost,normal cost,inefficient
+ORD0146,10/03/2026,WH-Delhi,Kolkata,Madurai,Books,Bike,In-house,309,2,3,1,Delayed,411.94,15568.18,Card,1,10/06/2026,delayed,normal cost,high cost,not completed
+ORD0147,02/01/2026,WH-Mumbai,Coimbatore,Ahmedabad,Books,Truck,Partner A,538,3,3,0,Delivered,1196.96,7374.41,Card,4,02/04/2026,delayed,high cost,normal cost,efficient
+ORD0148,06/01/2026,WH-Delhi,Delhi,Kolkata,Groceries,Van,Partner C,1032,4,5,1,Delayed,2094.56,17029.8,Prepaid,3,06/06/2026,delayed,high cost,high cost,not completed
+ORD0149,01/03/2026,WH-Hyderabad,Coimbatore,Madurai,Groceries,Truck,Partner A,1103,4,6,2,Delivered,2757.13,2571.74,Cash on Delivery,4,01/09/2026,delayed,high cost,normal cost,inefficient
+ORD0150,08/25/2026,WH-Bengaluru,Kolkata,Mumbai,Books,Truck,In-house,738,3,4,1,Delivered,1074.22,15257.48,UPI,3,08/29/2026,delayed,high cost,high cost,inefficient
+ORD0151,10/03/2026,WH-Hyderabad,Coimbatore,Hyderabad,Groceries,Van,In-house,683,3,2,-1,Delivered,593.97,10061.8,Card,2,10/05/2026,delayed,normal cost,high cost,efficient
+ORD0152,03/19/2026,WH-Hyderabad,Delhi,Madurai,Beauty,Truck,In-house,279,1,2,0,Returned,699.91,6331.07,UPI,2,04/03/2026,returned,normal cost,normal cost,not completed
+ORD0153,08/02/2026,WH-Hyderabad,Bengaluru,Kolkata,Beauty,Van,Partner A,455,2,3,1,Delivered,893.88,5237.99,Cash on Delivery,5,08/05/2026,delayed,normal cost,normal cost,inefficient
+ORD0154,02/08/2026,WH-Bengaluru,Bengaluru,Mumbai,Beauty,Truck,Partner C,1168,4,51,1,Cancelled,1373.09,2477.53,Prepaid,4,02/02/2026,cancelled,high cost,normal cost,not completed
+ORD0155,01/27/2026,WH-Mumbai,Chennai,Bengaluru,Electronics,Truck,Partner A,172,1,2,1,Delivered,513.35,16052.07,UPI,4,01/29/2026,delayed,normal cost,high cost,inefficient
+ORD0156,04/14/2026,WH-Chennai,Bengaluru,Delhi,Clothing,Van,In-house,95,1,2,1,Delayed,186.29,21091.24,Prepaid,5,04/16/2026,delayed,normal cost,high cost,not completed
+ORD0157,09/22/2026,WH-Chennai,Coimbatore,Bengaluru,Furniture,Bike,Partner B,379,2,3,1,Delivered,666.8,7423.39,Prepaid,5,09/25/2026,delayed,normal cost,normal cost,inefficient
+ORD0158,07/07/2026,WH-Mumbai,Ahmedabad,Bengaluru,Beauty,Van,Partner B,403,2,2,0,Delivered,668.23,10373.62,Prepaid,5,07/09/2026,delayed,normal cost,high cost,efficient
+ORD0159,08/20/2026,WH-Delhi,Hyderabad,Madurai,Books,Van,Partner B,999,3,3,0,Delivered,1831.77,23217.27,Cash on Delivery,3,08/23/2026,delayed,high cost,high cost,efficient
+ORD0160,08/10/2026,WH-Chennai,Bengaluru,Chennai,Furniture,Van,Partner C,501,2,2,0,Delivered,829.57,24064.45,Cash on Delivery,1,08/12/2026,delayed,normal cost,high cost,efficient
+ORD0161,06/26/2026,WH-Bengaluru,Chennai,Kolkata,Beauty,Van,Partner B,527,2,3,1,Delivered,587.12,23541.64,UPI,1,06/29/2026,delayed,normal cost,high cost,inefficient
+ORD0162,07/12/2026,WH-Bengaluru,Mumbai,Pune,Beauty,Bike,Partner C,358,1,1,0,Delivered,745.76,21280.82,UPI,2,07/13/2026,delayed,normal cost,high cost,efficient
+ORD0163,07/24/2026,WH-Bengaluru,Hyderabad,Kolkata,Electronics,Truck,Partner C,705,4,5,1,Delayed,1659.17,23340.1,UPI,3,07/29/2026,delayed,high cost,high cost,not completed
+ORD0164,04/01/2026,WH-Mumbai,Ahmedabad,Mumbai,Books,Truck,Partner C,301,2,2,0,Delivered,483.41,8191.04,UPI,3,04/03/2026,delayed,normal cost,normal cost,efficient
+ORD0165,05/04/2026,WH-Chennai,Pune,Coimbatore,Furniture,Bike,In-house,903,3,4,1,Delivered,1972.73,11295.49,Prepaid,1,05/08/2026,delayed,high cost,high cost,inefficient
+ORD0166,01/07/2026,WH-Mumbai,Ahmedabad,Hyderabad,Clothing,Van,In-house,147,1,3,2,Delivered,196.63,14647.75,Prepaid,3,01/10/2026,delayed,normal cost,high cost,inefficient
+ORD0167,03/10/2026,WH-Delhi,Pune,Coimbatore,Furniture,Bike,Partner B,540,2,1,-1,Delivered,576.96,22621.63,Prepaid,5,03/11/2026,delayed,normal cost,high cost,efficient
+ORD0168,07/17/2026,WH-Mumbai,Bengaluru,Coimbatore,Furniture,Truck,Partner A,248,1,1,0,Delivered,509.8,9151.74,Cash on Delivery,3,07/18/2026,delayed,normal cost,normal cost,efficient
+ORD0169,04/18/2026,WH-Chennai,Chennai,Mumbai,Furniture,Van,Partner B,535,2,3,1,Delivered,1101.8,2794.24,Card,4,04/21/2026,delayed,high cost,normal cost,inefficient
+ORD0170,01/13/2026,WH-Hyderabad,Madurai,Hyderabad,Groceries,Van,In-house,697,3,4,1,Returned,1664.75,5233.37,Card,4,03/04/2026,returned,high cost,normal cost,not completed
+ORD0171,10/13/2026,WH-Hyderabad,Delhi,Chennai,Beauty,Truck,Partner C,1050,3,4,1,Delivered,1852.33,2184.36,Card,3,10/17/2026,delayed,high cost,normal cost,inefficient
+ORD0172,07/11/2026,WH-Chennai,Delhi,Pune,Beauty,Van,In-house,197,1,4,3,Delivered,376.13,12868.3,Card,4,07/15/2026,delayed,normal cost,high cost,inefficient
+ORD0173,04/21/2026,WH-Mumbai,Ahmedabad,Bengaluru,Clothing,Van,Partner C,462,2,4,2,Delivered,572.45,21524.14,UPI,3,04/25/2026,delayed,normal cost,high cost,inefficient
+ORD0174,05/24/2026,WH-Chennai,Ahmedabad,Bengaluru,Furniture,Van,Partner C,320,2,2,0,Delivered,670.76,8658.46,Prepaid,1,05/26/2026,delayed,normal cost,normal cost,efficient
+ORD0175,03/27/2026,WH-Chennai,Delhi,Mumbai,Books,Van,Partner C,45,1,3,2,Delivered,184.4,16357.17,Cash on Delivery,2,03/30/2026,delayed,normal cost,high cost,inefficient
+ORD0176,03/23/2026,WH-Bengaluru,Bengaluru,Hyderabad,Groceries,Bike,In-house,830,3,1,-2,Delivered,1200.65,13166.44,Cash on Delivery,1,03/24/2026,delayed,high cost,high cost,efficient
+ORD0177,04/23/2026,WH-Chennai,Mumbai,Kolkata,Electronics,Bike,In-house,916,4,4,0,Delivered,1289.85,20304.99,Cash on Delivery,1,04/27/2026,delayed,high cost,high cost,efficient
+ORD0178,07/09/2026,WH-Hyderabad,Delhi,Coimbatore,Electronics,Van,In-house,423,2,3,1,Delayed,392.11,15133.98,Card,4,07/12/2026,delayed,normal cost,high cost,not completed
+ORD0179,07/09/2026,WH-Delhi,Hyderabad,Ahmedabad,Books,Bike,Partner A,1180,5,3,-2,Delivered,1155.37,8573.07,UPI,1,07/12/2026,delayed,high cost,normal cost,efficient
+ORD0180,06/03/2026,WH-Chennai,Mumbai,Chennai,Electronics,Truck,Partner A,584,3,2,-1,Delivered,1482.41,6828.78,Prepaid,1,06/05/2026,delayed,high cost,normal cost,efficient
+ORD0181,10/07/2026,WH-Delhi,Coimbatore,Pune,Books,Bike,Partner A,1185,3,3,0,Delivered,1767.5,7167.31,Card,5,10/10/2026,delayed,high cost,normal cost,efficient
+ORD0182,03/10/2026,WH-Bengaluru,Bengaluru,Coimbatore,Furniture,Bike,Partner A,372,2,2,0,Delivered,410.07,16951.62,UPI,2,03/12/2026,delayed,normal cost,high cost,efficient
+ORD0183,08/04/2026,WH-Bengaluru,Pune,Delhi,Groceries,Truck,Partner A,789,4,4,0,Delivered,1894.59,8730.59,Prepaid,5,08/08/2026,delayed,high cost,normal cost,efficient
+ORD0184,07/23/2026,WH-Delhi,Coimbatore,Mumbai,Clothing,Truck,Partner C,170,2,1,-1,Delivered,460.23,24822,UPI,4,07/24/2026,delayed,normal cost,high cost,efficient
+ORD0185,06/09/2026,WH-Bengaluru,Coimbatore,Bengaluru,Furniture,Bike,Partner C,547,2,2,0,Delivered,454.69,2929.17,Prepaid,2,06/11/2026,delayed,normal cost,normal cost,efficient
+ORD0186,03/23/2026,WH-Bengaluru,Bengaluru,Ahmedabad,Groceries,Van,In-house,464,2,2,1,Returned,424.68,5252.33,Prepaid,2,12/12/2026,returned,normal cost,normal cost,not completed
+ORD0187,01/14/2026,WH-Chennai,Delhi,Madurai,Electronics,Bike,Partner B,645,3,4,1,Delivered,1468.42,11000.14,Card,4,01/18/2026,delayed,high cost,high cost,inefficient
+ORD0188,10/06/2026,WH-Chennai,Pune,Chennai,Books,Van,In-house,1114,4,5,1,Delayed,924.53,19312.13,UPI,2,10/11/2026,delayed,normal cost,high cost,not completed
+ORD0189,08/14/2026,WH-Mumbai,Hyderabad,Ahmedabad,Groceries,Bike,Partner A,506,3,5,2,Delivered,754.87,22015.44,Cash on Delivery,2,08/19/2026,delayed,normal cost,high cost,inefficient
+ORD0190,04/09/2026,WH-Delhi,Coimbatore,Pune,Groceries,Bike,Partner A,76,2,3,1,Delivered,133.67,14253.31,Prepaid,4,04/12/2026,delayed,normal cost,high cost,inefficient
+ORD0191,01/03/2026,WH-Bengaluru,Coimbatore,Pune,Books,Truck,In-house,1162,4,6,2,Delivered,2564.73,14708.01,Prepaid,3,01/09/2026,delayed,high cost,high cost,inefficient
+ORD0192,06/19/2026,WH-Bengaluru,Mumbai,Coimbatore,Electronics,Van,Partner B,323,2,4,2,Returned,587.37,6649.29,Prepaid,2,11/11/2026,returned,normal cost,normal cost,not completed
+ORD0193,09/26/2026,WH-Delhi,Hyderabad,Bengaluru,Clothing,Van,Partner B,324,3,5,2,Returned,392.89,2827.75,Cash on Delivery,3,10/10/2026,returned,normal cost,normal cost,not completed
+ORD0194,01/27/2026,WH-Mumbai,Madurai,Bengaluru,Books,Truck,In-house,708,3,5,2,Delivered,1175.17,10550,Cash on Delivery,3,02/01/2026,delayed,high cost,high cost,inefficient
+ORD0195,07/03/2026,WH-Delhi,Chennai,Kolkata,Furniture,Van,In-house,60,1,1,0,Delivered,218.88,18775.73,Prepaid,4,07/04/2026,delayed,normal cost,high cost,efficient
+ORD0196,04/21/2026,WH-Bengaluru,Madurai,Pune,Clothing,Bike,Partner A,569,3,4,1,Delivered,806.6,5124.75,Prepaid,2,04/25/2026,delayed,normal cost,normal cost,inefficient
+ORD0197,07/27/2026,WH-Hyderabad,Delhi,Ahmedabad,Clothing,Van,Partner A,930,4,4,0,Delivered,2169.39,19893.4,UPI,5,07/31/2026,delayed,high cost,high cost,efficient
+ORD0198,10/24/2026,WH-Mumbai,Madurai,Pune,Electronics,Van,In-house,37,1,2,1,Delivered,137.83,18154.93,UPI,3,10/26/2026,delayed,normal cost,high cost,inefficient
+ORD0199,06/27/2026,WH-Bengaluru,Madurai,Pune,Beauty,Bike,Partner A,1045,4,4,0,Delivered,1918.38,10650.51,Card,2,07/01/2026,delayed,high cost,high cost,efficient
+ORD0200,03/03/2026,WH-Chennai,Kolkata,Chennai,Books,Van,In-house,601,2,2,0,Delivered,1493.86,17777.57,Prepaid,4,03/05/2026,delayed,high cost,high cost,efficient
+ORD0201,01/22/2026,WH-Hyderabad,Coimbatore,Delhi,Books,Bike,Partner B,66,2,2,0,Delivered,134.12,12279.62,UPI,5,01/24/2026,delayed,normal cost,high cost,efficient
+ORD0202,05/10/2026,WH-Hyderabad,Hyderabad,Kolkata,Books,Truck,In-house,765,4,4,0,Delivered,905.51,8964.98,Cash on Delivery,5,05/14/2026,delayed,normal cost,normal cost,efficient
+ORD0203,07/04/2026,WH-Delhi,Ahmedabad,Coimbatore,Beauty,Bike,Partner A,53,2,2,0,Delivered,160.94,5421.75,Prepaid,1,07/06/2026,delayed,normal cost,normal cost,efficient
+ORD0204,06/24/2026,WH-Chennai,Bengaluru,Pune,Beauty,Bike,Partner A,385,3,2,-1,Delivered,872.76,9396.9,UPI,4,06/26/2026,delayed,normal cost,normal cost,efficient
+ORD0205,06/05/2026,WH-Hyderabad,Coimbatore,Ahmedabad,Books,Van,In-house,356,2,4,2,Delivered,383.02,837.97,Card,5,06/09/2026,delayed,normal cost,normal cost,inefficient
+ORD0206,06/14/2026,WH-Mumbai,Coimbatore,Mumbai,Beauty,Van,Partner A,353,2,3,1,Delayed,417.19,20809.92,Card,1,06/17/2026,delayed,normal cost,high cost,not completed
+ORD0207,10/03/2026,WH-Delhi,Kolkata,Coimbatore,Groceries,Van,Partner A,327,2,2,0,Delivered,490.62,7810.65,Cash on Delivery,3,10/05/2026,delayed,normal cost,normal cost,efficient
+ORD0208,09/19/2026,WH-Bengaluru,Hyderabad,Kolkata,Electronics,Van,Partner C,696,3,2,0,Cancelled,745.39,463.28,Prepaid,3,11/05/2026,cancelled,normal cost,normal cost,not completed
+ORD0209,01/14/2026,WH-Chennai,Mumbai,Coimbatore,Electronics,Van,Partner B,141,1,1,0,Delivered,181.32,14980.94,Cash on Delivery,3,01/15/2026,delayed,normal cost,high cost,efficient
+ORD0210,04/28/2026,WH-Delhi,Delhi,Kolkata,Groceries,Van,Partner B,722,3,1,0,Returned,888.9,14007.97,Card,4,01/20/2026,returned,normal cost,high cost,not completed
+ORD0211,06/11/2026,WH-Chennai,Kolkata,Ahmedabad,Books,Van,Partner A,1170,4,6,2,Delivered,1369.8,13309,Prepaid,3,06/17/2026,delayed,high cost,high cost,inefficient
+ORD0212,03/01/2026,WH-Hyderabad,Coimbatore,Kolkata,Electronics,Truck,Partner B,1008,4,5,1,Delivered,2026.15,15882.81,Prepaid,5,03/06/2026,delayed,high cost,high cost,inefficient
+ORD0213,05/21/2026,WH-Bengaluru,Mumbai,Ahmedabad,Clothing,Truck,Partner A,841,4,4,0,Delivered,1804.73,24942.27,Cash on Delivery,4,05/25/2026,delayed,high cost,high cost,efficient
+ORD0214,05/25/2026,WH-Hyderabad,Madurai,Delhi,Electronics,Van,Partner A,83,1,2,1,Delivered,230.85,18075.35,UPI,5,05/27/2026,delayed,normal cost,high cost,inefficient
+ORD0215,01/08/2026,WH-Bengaluru,Kolkata,Coimbatore,Books,Bike,Partner A,135,1,2,1,Delayed,150.25,14908.81,UPI,5,01/10/2026,delayed,normal cost,high cost,not completed
+ORD0216,06/28/2026,WH-Bengaluru,Ahmedabad,Delhi,Groceries,Van,Partner C,365,2,1,-1,Delivered,658.01,9363.75,UPI,1,06/29/2026,delayed,normal cost,normal cost,efficient
+ORD0217,10/03/2026,WH-Delhi,Ahmedabad,Mumbai,Clothing,Bike,In-house,614,2,1,-1,Delivered,864.93,19369.52,Card,2,10/04/2026,delayed,normal cost,high cost,efficient
+ORD0218,10/15/2026,WH-Mumbai,Bengaluru,Pune,Electronics,Truck,Partner C,243,2,2,0,Delivered,533.24,5490.59,UPI,4,10/17/2026,delayed,normal cost,normal cost,efficient
+ORD0219,08/20/2026,WH-Bengaluru,Ahmedabad,Pune,Furniture,Bike,In-house,998,4,4,0,Delivered,1636.9,16147.36,Card,5,08/24/2026,delayed,high cost,high cost,efficient
+ORD0220,01/30/2026,WH-Delhi,Coimbatore,Hyderabad,Books,Bike,In-house,391,3,3,0,Delivered,451.7,4289.37,UPI,2,02/02/2026,delayed,normal cost,normal cost,efficient
+ORD0221,05/11/2026,WH-Chennai,Bengaluru,Ahmedabad,Clothing,Truck,Partner C,1098,4,7,3,Delivered,2096.75,17339.76,UPI,4,05/18/2026,delayed,high cost,high cost,inefficient
+ORD0222,08/23/2026,WH-Hyderabad,Bengaluru,Pune,Electronics,Van,Partner A,406,2,5,3,Cancelled,598.67,6433.2,Cash on Delivery,5,10/11/2026,cancelled,normal cost,normal cost,not completed
+ORD0223,02/21/2026,WH-Hyderabad,Kolkata,Hyderabad,Clothing,Van,Partner A,1127,5,4,-2,Delivered,2689.01,7309.22,UPI,2,02/24/2026,delayed,high cost,normal cost,efficient
+ORD0224,09/19/2026,WH-Hyderabad,Chennai,Madurai,Clothing,Van,Partner B,747,4,3,-2,Cancelled,1105.86,1271.01,UPI,2,10/22/2026,cancelled,high cost,normal cost,not completed
+ORD0225,04/24/2026,WH-Mumbai,Chennai,Kolkata,Groceries,Van,Partner C,676,3,5,2,Delivered,1353.88,21509.41,UPI,3,04/29/2026,delayed,high cost,high cost,inefficient
+ORD0226,02/28/2026,WH-Bengaluru,Mumbai,Chennai,Groceries,Bike,In-house,728,3,4,1,Delivered,1042.57,19249.61,Cash on Delivery,5,03/04/2026,delayed,high cost,high cost,inefficient
+ORD0227,08/08/2026,WH-Hyderabad,Ahmedabad,Pune,Furniture,Van,Partner C,120,1,1,0,Delivered,300.15,11554.45,Cash on Delivery,5,08/09/2026,delayed,normal cost,high cost,efficient
+ORD0228,07/04/2026,WH-Delhi,Madurai,Hyderabad,Furniture,Van,Partner C,947,4,4,0,Delivered,1536.32,19379.15,Card,2,07/08/2026,delayed,high cost,high cost,efficient
+ORD0229,06/17/2026,WH-Mumbai,Madurai,Ahmedabad,Groceries,Truck,Partner C,1084,4,4,0,Delivered,1946.43,10706.75,Card,2,06/21/2026,delayed,high cost,high cost,efficient
+ORD0230,03/14/2026,WH-Mumbai,Ahmedabad,Chennai,Groceries,Truck,Partner B,713,4,5,1,Delivered,1153.6,11743.94,UPI,4,03/19/2026,delayed,high cost,high cost,inefficient
+ORD0231,09/05/2026,WH-Bengaluru,Coimbatore,Ahmedabad,Beauty,Truck,In-house,696,3,6,3,Delivered,1567.28,16698.35,UPI,5,09/11/2026,delayed,high cost,high cost,inefficient
+ORD0232,09/02/2026,WH-Bengaluru,Mumbai,Coimbatore,Groceries,Truck,Partner A,94,2,2,0,Delivered,217.73,5837.94,UPI,3,09/04/2026,delayed,normal cost,normal cost,efficient
+ORD0233,02/24/2026,WH-Bengaluru,Pune,Kolkata,Beauty,Truck,In-house,970,4,4,0,Delivered,1826.95,11320.07,Cash on Delivery,3,02/28/2026,delayed,high cost,high cost,efficient
+ORD0234,05/31/2026,WH-Bengaluru,Bengaluru,Delhi,Beauty,Van,In-house,944,4,4,0,Delivered,2110.74,4048.93,Card,2,06/04/2026,delayed,high cost,normal cost,efficient
+ORD0235,08/11/2026,WH-Delhi,Kolkata,Bengaluru,Groceries,Van,Partner C,317,2,3,1,Delivered,833.76,21902.56,Card,2,08/14/2026,delayed,normal cost,high cost,inefficient
+ORD0236,04/28/2026,WH-Mumbai,Ahmedabad,Coimbatore,Beauty,Van,Partner A,1024,4,4,0,Delivered,2032,11843.03,Card,3,05/02/2026,delayed,high cost,high cost,efficient
+ORD0237,08/29/2026,WH-Delhi,Ahmedabad,Chennai,Electronics,Bike,In-house,308,2,2,0,Delivered,514.06,24774.09,Prepaid,5,08/31/2026,delayed,normal cost,high cost,efficient
+ORD0238,08/31/2026,WH-Hyderabad,Hyderabad,Pune,Groceries,Bike,Partner B,806,3,1,-2,Delivered,786.46,9988.06,UPI,1,09/01/2026,delayed,normal cost,normal cost,efficient
+ORD0239,01/11/2026,WH-Delhi,Mumbai,Delhi,Electronics,Van,In-house,337,2,2,0,Delivered,645.49,2554.46,UPI,3,01/13/2026,delayed,normal cost,normal cost,efficient
+ORD0240,04/19/2026,WH-Mumbai,Pune,Madurai,Clothing,Bike,Partner A,224,1,2,1,Delayed,277.59,18169.3,Prepaid,3,04/21/2026,delayed,normal cost,high cost,not completed
+ORD0241,09/29/2026,WH-Chennai,Madurai,Pune,Groceries,Van,Partner A,843,4,6,2,Delivered,814.16,8065.17,Card,4,10/05/2026,delayed,normal cost,normal cost,inefficient
+ORD0242,07/22/2026,WH-Bengaluru,Chennai,Madurai,Books,Bike,Partner B,983,3,4,1,Delivered,804.78,18913.74,Card,1,07/26/2026,delayed,normal cost,high cost,inefficient
+ORD0243,06/08/2026,WH-Hyderabad,Bengaluru,Delhi,Clothing,Bike,Partner B,153,1,3,2,Delivered,322.06,17249.53,Prepaid,2,06/11/2026,delayed,normal cost,high cost,inefficient
+ORD0244,09/08/2026,WH-Chennai,Coimbatore,Chennai,Beauty,Truck,Partner C,559,2,2,2,Cancelled,1121.92,8993.92,UPI,2,06/10/2026,cancelled,high cost,normal cost,not completed
+ORD0245,05/28/2026,WH-Mumbai,Kolkata,Chennai,Furniture,Bike,In-house,550,2,3,1,Delayed,1103.51,4799.25,Cash on Delivery,2,05/31/2026,delayed,high cost,normal cost,not completed
+ORD0246,05/06/2026,WH-Hyderabad,Chennai,Pune,Beauty,Van,In-house,48,2,3,1,Returned,188.94,7373.27,Cash on Delivery,1,05/23/2026,returned,normal cost,normal cost,not completed
+ORD0247,10/20/2026,WH-Bengaluru,Ahmedabad,Madurai,Beauty,Van,In-house,891,4,5,1,Delivered,1039.89,11417.58,UPI,5,10/25/2026,delayed,high cost,high cost,inefficient
+ORD0248,07/12/2026,WH-Bengaluru,Ahmedabad,Delhi,Clothing,Van,In-house,601,3,3,0,Delivered,943.09,11096.4,UPI,5,07/15/2026,delayed,normal cost,high cost,efficient
+ORD0249,06/26/2026,WH-Chennai,Chennai,Bengaluru,Clothing,Van,Partner A,925,3,4,1,Delivered,1232.02,19011.4,Card,3,06/30/2026,delayed,high cost,high cost,inefficient
+ORD0250,08/13/2026,WH-Bengaluru,Chennai,Delhi,Groceries,Van,In-house,1177,5,4,1,Returned,1733.98,3315.46,Prepaid,2,02/02/2026,returned,high cost,normal cost,not completed
+ORD0251,01/11/2026,WH-Chennai,Coimbatore,Delhi,Groceries,Bike,In-house,1071,4,4,0,Delivered,1179.42,7045.61,Prepaid,1,01/15/2026,delayed,high cost,normal cost,efficient
+ORD0252,02/28/2026,WH-Bengaluru,Chennai,Mumbai,Clothing,Bike,Partner A,666,3,3,2,Cancelled,1567.02,2930.63,Prepaid,3,12/25/2026,cancelled,high cost,normal cost,not completed
+ORD0253,06/20/2026,WH-Hyderabad,Kolkata,Delhi,Groceries,Truck,In-house,738,3,5,2,Delivered,1433.31,10647.07,Prepaid,5,06/25/2026,delayed,high cost,high cost,inefficient
+ORD0254,10/27/2026,WH-Hyderabad,Pune,Mumbai,Furniture,Truck,In-house,805,3,3,0,Delivered,1475.55,17683.82,Card,1,10/30/2026,delayed,high cost,high cost,efficient
+ORD0255,04/10/2026,WH-Bengaluru,Bengaluru,Madurai,Clothing,Truck,In-house,304,2,1,-1,Delivered,351.67,4235.88,Card,4,04/11/2026,delayed,normal cost,normal cost,efficient
+ORD0256,07/25/2026,WH-Chennai,Pune,Kolkata,Groceries,Van,Partner A,578,3,3,0,Delivered,1037.94,22077.2,Prepaid,4,07/28/2026,delayed,high cost,high cost,efficient
+ORD0257,10/02/2026,WH-Delhi,Hyderabad,Kolkata,Electronics,Truck,In-house,28,2,2,1,Returned,168.1,10602.36,Prepaid,4,10/13/2026,returned,normal cost,high cost,not completed
+ORD0258,07/14/2026,WH-Delhi,Madurai,Ahmedabad,Groceries,Van,In-house,197,2,1,1,Returned,330.55,4136.38,UPI,5,10/11/2026,returned,normal cost,normal cost,not completed
+ORD0259,02/13/2026,WH-Chennai,Coimbatore,Delhi,Electronics,Bike,Partner A,1165,4,4,0,Delivered,1485.16,7265.77,UPI,2,02/17/2026,delayed,high cost,normal cost,efficient
+ORD0260,07/15/2026,WH-Chennai,Hyderabad,Bengaluru,Books,Van,Partner B,324,2,3,1,Delivered,697.87,17974.24,UPI,4,07/18/2026,delayed,normal cost,high cost,inefficient
+ORD0261,08/04/2026,WH-Delhi,Kolkata,Bengaluru,Books,Bike,In-house,93,1,1,0,Delivered,196.61,19823.91,Prepaid,3,08/05/2026,delayed,normal cost,high cost,efficient
+ORD0262,06/18/2026,WH-Mumbai,Chennai,Delhi,Furniture,Bike,Partner C,993,3,4,1,Delivered,2129.91,14953.88,Prepaid,2,06/22/2026,delayed,high cost,high cost,inefficient
+ORD0263,07/17/2026,WH-Bengaluru,Delhi,Pune,Clothing,Bike,Partner B,146,2,3,1,Returned,326.35,17530.21,Card,4,06/21/2026,returned,normal cost,high cost,not completed
+ORD0264,03/16/2026,WH-Chennai,Chennai,Kolkata,Groceries,Bike,Partner A,401,2,3,1,Delayed,704.77,8025.33,Cash on Delivery,4,03/19/2026,delayed,normal cost,normal cost,not completed
+ORD0265,06/30/2026,WH-Mumbai,Kolkata,Mumbai,Beauty,Bike,In-house,571,4,2,-2,Delivered,1391.19,17725.94,Prepaid,3,07/02/2026,delayed,high cost,high cost,efficient
+ORD0266,09/27/2026,WH-Hyderabad,Mumbai,Hyderabad,Groceries,Van,Partner A,1111,4,5,1,Delayed,1728.35,16152.52,Card,4,10/02/2026,delayed,high cost,high cost,not completed
+ORD0267,01/30/2026,WH-Bengaluru,Madurai,Delhi,Beauty,Van,Partner A,45,1,1,0,Delivered,123.1,5585.38,UPI,1,01/31/2026,delayed,normal cost,normal cost,efficient
+ORD0268,02/19/2026,WH-Chennai,Madurai,Hyderabad,Furniture,Van,Partner A,458,3,4,1,Delivered,749.77,652.36,UPI,1,02/23/2026,delayed,normal cost,normal cost,inefficient
+ORD0269,09/18/2026,WH-Bengaluru,Chennai,Ahmedabad,Groceries,Van,Partner B,795,3,4,1,Delivered,936.47,3069.2,Prepaid,3,09/22/2026,delayed,normal cost,normal cost,inefficient
+ORD0270,10/06/2026,WH-Bengaluru,Hyderabad,Delhi,Groceries,Van,Partner C,552,3,1,-2,Delivered,1264.29,24123.38,Card,5,10/07/2026,delayed,high cost,high cost,efficient
+ORD0271,04/28/2026,WH-Chennai,Kolkata,Hyderabad,Clothing,Truck,In-house,203,2,2,0,Delivered,539.67,16113.41,Card,3,04/30/2026,delayed,normal cost,high cost,efficient
+ORD0272,01/08/2026,WH-Mumbai,Ahmedabad,Hyderabad,Furniture,Bike,Partner B,372,2,2,0,Delivered,695.36,4197.45,Cash on Delivery,4,01/10/2026,delayed,normal cost,normal cost,efficient
+ORD0273,02/18/2026,WH-Delhi,Ahmedabad,Hyderabad,Clothing,Van,In-house,966,4,6,2,Delivered,1645.84,3439.72,Prepaid,2,02/24/2026,delayed,high cost,normal cost,inefficient
+ORD0274,06/11/2026,WH-Delhi,Chennai,Coimbatore,Furniture,Van,Partner B,65,1,5,1,Cancelled,211.35,9569.33,Prepaid,4,11/25/2026,cancelled,normal cost,normal cost,not completed
+ORD0275,01/22/2026,WH-Bengaluru,Chennai,Mumbai,Electronics,Van,Partner B,995,3,3,0,Delivered,1087.38,270.41,Card,4,01/25/2026,delayed,high cost,normal cost,efficient
+ORD0276,02/25/2026,WH-Mumbai,Pune,Hyderabad,Electronics,Bike,Partner C,69,1,2,1,Delivered,198.52,24118.08,Cash on Delivery,1,02/27/2026,delayed,normal cost,high cost,inefficient
+ORD0277,03/11/2026,WH-Mumbai,Chennai,Bengaluru,Clothing,Bike,Partner B,238,1,2,1,Delayed,489.17,24618.48,UPI,5,03/13/2026,delayed,normal cost,high cost,not completed
+ORD0278,04/20/2026,WH-Chennai,Kolkata,Chennai,Furniture,Truck,In-house,59,2,3,1,Delayed,193.73,1677.89,Cash on Delivery,1,04/23/2026,delayed,normal cost,normal cost,not completed
+ORD0279,06/22/2026,WH-Mumbai,Hyderabad,Mumbai,Groceries,Bike,Partner A,246,2,4,2,Returned,369.48,13986.5,UPI,4,12/24/2026,returned,normal cost,high cost,not completed
+ORD0280,06/11/2026,WH-Chennai,Coimbatore,Hyderabad,Furniture,Truck,Partner B,1109,4,3,-1,Delivered,918.12,1798.64,Cash on Delivery,5,06/14/2026,delayed,normal cost,normal cost,efficient
+ORD0281,07/30/2026,WH-Mumbai,Ahmedabad,Coimbatore,Furniture,Bike,Partner B,1171,4,5,1,Delayed,880.57,7194.57,Cash on Delivery,1,08/04/2026,delayed,normal cost,normal cost,not completed
+ORD0282,03/28/2026,WH-Hyderabad,Kolkata,Bengaluru,Groceries,Truck,Partner B,179,3,3,0,Delivered,407.43,11123.91,UPI,1,03/31/2026,delayed,normal cost,high cost,efficient
+ORD0283,02/19/2026,WH-Hyderabad,Chennai,Hyderabad,Books,Bike,Partner A,546,2,2,0,Delivered,1250.96,14183.41,Cash on Delivery,5,02/21/2026,delayed,high cost,high cost,efficient
+ORD0284,03/30/2026,WH-Delhi,Mumbai,Hyderabad,Electronics,Truck,Partner A,966,4,5,1,Delivered,1256.11,12352.14,UPI,5,04/04/2026,delayed,high cost,high cost,inefficient
+ORD0285,04/03/2026,WH-Delhi,Hyderabad,Kolkata,Electronics,Bike,Partner B,246,1,1,0,Delivered,406.72,8632.72,Prepaid,2,04/04/2026,delayed,normal cost,normal cost,efficient
+ORD0286,04/08/2026,WH-Mumbai,Bengaluru,Ahmedabad,Beauty,Van,Partner B,1153,4,4,0,Delivered,2494.01,12215.85,UPI,4,04/12/2026,delayed,high cost,high cost,efficient
+ORD0287,07/19/2026,WH-Mumbai,Pune,Chennai,Clothing,Bike,In-house,55,1,1,0,Delivered,132.26,10671.11,UPI,4,07/20/2026,delayed,normal cost,high cost,efficient
+ORD0288,08/07/2026,WH-Delhi,Delhi,Pune,Groceries,Van,Partner C,597,3,3,0,Delivered,984.26,905.36,Cash on Delivery,4,08/10/2026,delayed,normal cost,normal cost,efficient
+ORD0289,10/27/2026,WH-Bengaluru,Chennai,Coimbatore,Electronics,Bike,In-house,413,2,2,0,Delivered,374.35,23351.36,UPI,3,10/29/2026,delayed,normal cost,high cost,efficient
+ORD0290,05/26/2026,WH-Delhi,Chennai,Hyderabad,Beauty,Bike,In-house,889,3,4,1,Delayed,1313.26,17765.1,Prepaid,2,05/30/2026,delayed,high cost,high cost,not completed
+ORD0291,05/02/2026,WH-Delhi,Chennai,Madurai,Furniture,Bike,Partner C,1067,5,5,0,Delivered,829.43,6256.18,Prepaid,3,05/07/2026,delayed,normal cost,normal cost,efficient
+ORD0292,08/31/2026,WH-Bengaluru,Hyderabad,Ahmedabad,Groceries,Bike,Partner C,632,3,3,0,Delivered,1017.82,16879.22,Prepaid,1,09/03/2026,delayed,high cost,high cost,efficient
+ORD0293,04/28/2026,WH-Bengaluru,Madurai,Chennai,Electronics,Bike,In-house,638,4,5,1,Delivered,868.06,14124.84,Cash on Delivery,5,05/03/2026,delayed,normal cost,high cost,inefficient
+ORD0294,02/23/2026,WH-Delhi,Mumbai,Hyderabad,Beauty,Van,In-house,708,3,5,2,Delivered,1354.82,3592.51,UPI,2,02/28/2026,delayed,high cost,normal cost,inefficient
+ORD0295,09/14/2026,WH-Mumbai,Chennai,Hyderabad,Furniture,Van,In-house,446,3,2,2,Returned,737.12,23868.14,Card,5,03/29/2026,returned,normal cost,high cost,not completed
+ORD0296,06/17/2026,WH-Mumbai,Delhi,Bengaluru,Beauty,Van,Partner C,681,4,7,3,Delivered,867.56,3672.6,Cash on Delivery,2,06/24/2026,delayed,normal cost,normal cost,inefficient
+ORD0297,09/16/2026,WH-Hyderabad,Ahmedabad,Coimbatore,Groceries,Bike,Partner B,103,2,4,2,Delayed,253.21,13204.74,Prepaid,4,09/20/2026,delayed,normal cost,high cost,not completed
+ORD0298,06/04/2026,WH-Mumbai,Mumbai,Hyderabad,Furniture,Bike,Partner B,1053,4,4,0,Delivered,1687.15,1595.95,Prepaid,1,06/08/2026,delayed,high cost,normal cost,efficient
+ORD0299,08/03/2026,WH-Mumbai,Chennai,Bengaluru,Clothing,Truck,In-house,1023,4,3,2,Returned,1119.25,13334.39,Cash on Delivery,3,06/05/2026,returned,high cost,high cost,not completed
+ORD0300,05/09/2026,WH-Bengaluru,Madurai,Kolkata,Groceries,Van,Partner C,682,3,1,-2,Delivered,1208.91,8387.44,Prepaid,2,05/10/2026,delayed,high cost,normal cost,efficient
+ORD0301,03/21/2026,WH-Hyderabad,Coimbatore,Bengaluru,Electronics,Van,Partner C,70,1,2,1,Delivered,209.81,18974.54,Cash on Delivery,5,03/23/2026,delayed,normal cost,high cost,inefficient
+ORD0302,07/11/2026,WH-Bengaluru,Chennai,Bengaluru,Clothing,Truck,Partner B,56,2,3,1,Delivered,176.15,19848.22,Card,5,07/14/2026,delayed,normal cost,high cost,inefficient
+ORD0303,03/28/2026,WH-Hyderabad,Coimbatore,Kolkata,Beauty,Van,In-house,124,1,1,0,Delivered,370.59,11120.5,Cash on Delivery,2,03/29/2026,delayed,normal cost,high cost,efficient
+ORD0304,07/26/2026,WH-Bengaluru,Pune,Madurai,Clothing,Truck,Partner C,995,3,4,1,Delivered,2024.41,20998.51,Cash on Delivery,3,07/30/2026,delayed,high cost,high cost,inefficient
+ORD0305,07/22/2026,WH-Mumbai,Mumbai,Coimbatore,Clothing,Van,Partner A,953,4,5,1,Delivered,2133.84,15348.11,Prepaid,4,07/27/2026,delayed,high cost,high cost,inefficient
+ORD0306,04/13/2026,WH-Hyderabad,Mumbai,Pune,Groceries,Van,Partner A,1028,5,6,1,Delivered,2054.68,14285.96,UPI,1,04/19/2026,delayed,high cost,high cost,inefficient
+ORD0307,03/25/2026,WH-Hyderabad,Delhi,Ahmedabad,Beauty,Truck,Partner C,729,3,3,0,Delivered,1581.43,15333.38,Card,3,03/28/2026,delayed,high cost,high cost,efficient
+ORD0308,07/02/2026,WH-Chennai,Madurai,Coimbatore,Books,Van,Partner A,145,2,1,-1,Delivered,219.34,20981.03,Prepaid,3,07/03/2026,delayed,normal cost,high cost,efficient
+ORD0309,05/23/2026,WH-Bengaluru,Chennai,Hyderabad,Beauty,Van,In-house,759,3,4,1,Delayed,810.58,7763.67,UPI,3,05/27/2026,delayed,normal cost,normal cost,not completed
+ORD0310,02/11/2026,WH-Chennai,Mumbai,Kolkata,Electronics,Van,Partner C,573,2,2,0,Delivered,1322.41,13941.67,Card,1,02/13/2026,delayed,high cost,high cost,efficient
+ORD0311,08/28/2026,WH-Delhi,Ahmedabad,Pune,Books,Van,Partner A,650,3,6,3,Delayed,1091.85,22636.53,UPI,4,09/03/2026,delayed,high cost,high cost,not completed
+ORD0312,01/05/2026,WH-Mumbai,Pune,Kolkata,Books,Bike,Partner B,1007,4,5,1,Delivered,1502.95,8227.41,Cash on Delivery,1,01/10/2026,delayed,high cost,normal cost,inefficient
+ORD0313,08/12/2026,WH-Bengaluru,Bengaluru,Chennai,Beauty,Van,Partner A,68,1,1,0,Delivered,233.39,20067.65,UPI,2,08/13/2026,delayed,normal cost,high cost,efficient
+ORD0314,05/14/2026,WH-Bengaluru,Madurai,Chennai,Clothing,Truck,In-house,404,2,2,0,Delivered,1014.94,22100.48,Card,1,05/16/2026,delayed,high cost,high cost,efficient
+ORD0315,02/09/2026,WH-Mumbai,Chennai,Delhi,Clothing,Truck,In-house,1185,5,6,1,Delivered,1461.03,5174.18,Prepaid,3,02/15/2026,delayed,high cost,normal cost,inefficient
+ORD0316,01/05/2026,WH-Hyderabad,Madurai,Ahmedabad,Groceries,Van,Partner A,729,3,4,1,Delayed,1785.34,15639.83,Cash on Delivery,1,01/09/2026,delayed,high cost,high cost,not completed
+ORD0317,07/20/2026,WH-Chennai,Mumbai,Kolkata,Books,Van,Partner B,934,3,3,0,Delivered,902.72,24137.27,Prepaid,2,07/23/2026,delayed,normal cost,high cost,efficient
+ORD0318,06/20/2026,WH-Bengaluru,Madurai,Chennai,Furniture,Truck,Partner A,271,2,3,1,Delivered,700.55,4617.39,Prepaid,2,06/23/2026,delayed,normal cost,normal cost,inefficient
+ORD0319,04/27/2026,WH-Delhi,Hyderabad,Mumbai,Books,Bike,In-house,525,3,2,-1,Delivered,583.81,8111.97,Cash on Delivery,4,04/29/2026,delayed,normal cost,normal cost,efficient
+ORD0320,06/10/2026,WH-Delhi,Chennai,Hyderabad,Clothing,Truck,Partner C,267,2,2,0,Delivered,512.45,5477.72,Prepaid,4,06/12/2026,delayed,normal cost,normal cost,efficient
+ORD0321,04/18/2026,WH-Chennai,Madurai,Delhi,Clothing,Bike,Partner B,891,4,3,-1,Delivered,1146.49,14395.02,Card,1,04/21/2026,delayed,high cost,high cost,efficient
+ORD0322,10/25/2026,WH-Mumbai,Pune,Coimbatore,Furniture,Bike,In-house,592,3,4,1,Delivered,1068.47,9689.9,Card,2,10/29/2026,delayed,high cost,normal cost,inefficient
+ORD0323,06/12/2026,WH-Chennai,Hyderabad,Coimbatore,Groceries,Bike,In-house,1190,4,4,0,Delivered,1737.94,22112.8,Prepaid,3,06/16/2026,delayed,high cost,high cost,efficient
+ORD0324,01/25/2026,WH-Bengaluru,Bengaluru,Kolkata,Books,Van,Partner A,407,2,4,2,Delayed,889.62,24808.12,Card,4,01/29/2026,delayed,normal cost,high cost,not completed
+ORD0325,08/08/2026,WH-Mumbai,Pune,Madurai,Books,Van,Partner B,975,4,5,0,Cancelled,2173.09,10926.15,UPI,2,10/04/2026,cancelled,high cost,high cost,not completed
+ORD0326,03/16/2026,WH-Mumbai,Delhi,Coimbatore,Beauty,Truck,Partner C,134,2,2,0,Delivered,360.73,4390.46,UPI,5,03/18/2026,delayed,normal cost,normal cost,efficient
+ORD0327,08/27/2026,WH-Delhi,Pune,Kolkata,Beauty,Bike,Partner C,265,2,2,0,Delivered,543.52,6441.73,Prepaid,3,08/29/2026,delayed,normal cost,normal cost,efficient
+ORD0328,01/26/2026,WH-Hyderabad,Coimbatore,Pune,Groceries,Van,Partner A,913,4,3,0,Cancelled,1125.21,7134.13,Cash on Delivery,1,08/30/2026,cancelled,high cost,normal cost,not completed
+ORD0329,04/09/2026,WH-Hyderabad,Pune,Chennai,Clothing,Bike,Partner B,387,2,2,0,Cancelled,527.6,16635.73,UPI,1,08/31/2026,cancelled,normal cost,high cost,not completed
+ORD0330,07/24/2026,WH-Hyderabad,Kolkata,Madurai,Beauty,Van,Partner B,571,2,1,0,Returned,1215.51,24055.37,Prepaid,2,09/01/2026,returned,high cost,high cost,not completed
+ORD0331,03/09/2026,WH-Hyderabad,Mumbai,Delhi,Books,Truck,In-house,831,4,2,-2,Delivered,1702.97,5733.57,Cash on Delivery,1,03/11/2026,delayed,high cost,normal cost,efficient
+ORD0332,02/05/2026,WH-Hyderabad,Kolkata,Pune,Electronics,Van,Partner A,784,4,2,-2,Delivered,904.2,7981.6,Prepaid,2,02/07/2026,delayed,normal cost,normal cost,efficient
+ORD0333,07/19/2026,WH-Bengaluru,Coimbatore,Delhi,Books,Van,Partner A,746,4,4,0,Delivered,1317.56,1774.48,Prepaid,1,07/23/2026,delayed,high cost,normal cost,efficient
+ORD0334,02/13/2026,WH-Hyderabad,Kolkata,Madurai,Electronics,Van,Partner B,1012,4,2,2,Returned,2032.14,13738.33,Prepaid,3,07/24/2026,returned,high cost,high cost,not completed
+ORD0335,07/10/2026,WH-Bengaluru,Kolkata,Delhi,Furniture,Van,Partner A,579,3,4,1,Delivered,918.25,17218.41,Prepaid,3,07/14/2026,delayed,normal cost,high cost,inefficient
+ORD0336,07/24/2026,WH-Bengaluru,Madurai,Delhi,Furniture,Van,Partner C,624,2,2,0,Delivered,1293.64,17709.87,UPI,3,07/26/2026,delayed,high cost,high cost,efficient
+ORD0337,10/09/2026,WH-Chennai,Mumbai,Madurai,Groceries,Van,In-house,478,2,1,-1,Delivered,988.49,2265.7,Cash on Delivery,5,10/10/2026,delayed,normal cost,normal cost,efficient
+ORD0338,04/14/2026,WH-Delhi,Hyderabad,Ahmedabad,Clothing,Van,In-house,672,3,2,-1,Delivered,1083.95,9423.05,UPI,3,04/16/2026,delayed,high cost,normal cost,efficient
+ORD0339,07/12/2026,WH-Hyderabad,Pune,Bengaluru,Beauty,Truck,In-house,17,1,4,3,Delivered,173.33,17893.94,UPI,3,07/16/2026,delayed,normal cost,high cost,inefficient
+ORD0340,10/24/2026,WH-Hyderabad,Chennai,Madurai,Books,Bike,In-house,999,4,5,1,Delivered,1610.38,13198.41,UPI,1,10/29/2026,delayed,high cost,high cost,inefficient
+ORD0341,09/19/2026,WH-Mumbai,Bengaluru,Delhi,Beauty,Bike,Partner B,243,1,3,2,Delivered,359.75,16795.23,UPI,4,09/22/2026,delayed,normal cost,high cost,inefficient
+ORD0342,09/03/2026,WH-Bengaluru,Bengaluru,Delhi,Groceries,Truck,Partner A,50,2,3,1,Delivered,195.92,13087.87,Cash on Delivery,3,09/06/2026,delayed,normal cost,high cost,inefficient
+ORD0343,09/17/2026,WH-Bengaluru,Madurai,Bengaluru,Clothing,Truck,In-house,425,2,2,0,Delivered,1031.2,3686.57,UPI,3,09/19/2026,delayed,high cost,normal cost,efficient
+ORD0344,06/03/2026,WH-Mumbai,Coimbatore,Chennai,Groceries,Bike,In-house,734,3,3,0,Delivered,1169.83,2557.15,UPI,2,06/06/2026,delayed,high cost,normal cost,efficient
+ORD0345,09/07/2026,WH-Chennai,Bengaluru,Hyderabad,Books,Bike,In-house,1060,4,5,1,Delivered,1543.61,23985.9,Prepaid,5,09/12/2026,delayed,high cost,high cost,inefficient
+ORD0346,06/28/2026,WH-Hyderabad,Hyderabad,Ahmedabad,Books,Bike,Partner A,172,1,1,0,Delivered,193.33,17446.26,Cash on Delivery,3,06/29/2026,delayed,normal cost,high cost,efficient
+ORD0347,07/19/2026,WH-Mumbai,Bengaluru,Hyderabad,Furniture,Bike,Partner C,527,3,2,-1,Delivered,580.37,2139.95,UPI,1,07/21/2026,delayed,normal cost,normal cost,efficient
+ORD0348,05/29/2026,WH-Hyderabad,Ahmedabad,Delhi,Electronics,Van,Partner A,456,3,3,1,Cancelled,687.64,2027.91,Prepaid,5,07/22/2026,cancelled,normal cost,normal cost,not completed
+ORD0349,10/26/2026,WH-Mumbai,Madurai,Ahmedabad,Groceries,Bike,In-house,658,4,4,0,Delivered,511.4,2607.03,Prepaid,4,10/30/2026,delayed,normal cost,normal cost,efficient
+ORD0350,03/22/2026,WH-Chennai,Mumbai,Ahmedabad,Furniture,Bike,Partner A,1025,4,4,0,Delivered,1018.17,4249.07,Cash on Delivery,1,03/26/2026,delayed,high cost,normal cost,efficient
+ORD0351,10/06/2026,WH-Delhi,Delhi,Chennai,Furniture,Van,In-house,519,2,2,0,Delivered,520.71,18101.44,Cash on Delivery,3,10/08/2026,delayed,normal cost,high cost,efficient
+ORD0352,08/08/2026,WH-Chennai,Coimbatore,Hyderabad,Furniture,Van,Partner B,1138,4,4,0,Delivered,1864.94,9037.74,Card,3,08/12/2026,delayed,high cost,normal cost,efficient
+ORD0353,04/28/2026,WH-Bengaluru,Kolkata,Hyderabad,Books,Van,Partner C,988,4,4,0,Delivered,2037.18,3598.23,Cash on Delivery,4,05/02/2026,delayed,high cost,normal cost,efficient
+ORD0354,04/13/2026,WH-Mumbai,Hyderabad,Pune,Clothing,Van,Partner C,449,3,5,2,Returned,736.71,20747.81,UPI,3,05/03/2026,returned,normal cost,high cost,not completed
+ORD0355,02/05/2026,WH-Chennai,Mumbai,Pune,Beauty,Truck,Partner B,963,4,5,0,Returned,1003.55,19781.27,UPI,3,05/04/2026,returned,high cost,high cost,not completed
+ORD0356,09/22/2026,WH-Chennai,Bengaluru,Coimbatore,Books,Van,Partner A,480,2,1,-1,Delivered,747.78,16317.92,Prepaid,1,09/23/2026,delayed,normal cost,high cost,efficient
+ORD0357,04/21/2026,WH-Mumbai,Mumbai,Hyderabad,Beauty,Bike,Partner A,363,2,2,0,Delivered,621.89,15521.32,Card,4,04/23/2026,delayed,normal cost,high cost,efficient
+ORD0358,06/22/2026,WH-Hyderabad,Madurai,Mumbai,Clothing,Bike,In-house,236,2,3,1,Delivered,475.73,22653.52,UPI,3,06/25/2026,delayed,normal cost,high cost,inefficient
+ORD0359,04/02/2026,WH-Mumbai,Mumbai,Ahmedabad,Electronics,Van,Partner B,815,4,5,1,Delivered,1368.99,8210.15,Card,2,04/07/2026,delayed,high cost,normal cost,inefficient
+ORD0360,04/06/2026,WH-Chennai,Hyderabad,Madurai,Furniture,Truck,In-house,714,3,6,3,Delivered,1603.67,22204.22,Card,3,04/12/2026,delayed,high cost,high cost,inefficient
+ORD0361,06/05/2026,WH-Delhi,Madurai,Pune,Beauty,Truck,Partner B,679,3,1,-2,Delivered,1103.68,12880.57,UPI,1,06/06/2026,delayed,high cost,high cost,efficient
+ORD0362,08/16/2026,WH-Chennai,Coimbatore,Bengaluru,Beauty,Van,Partner A,958,4,5,1,Delivered,1523.23,6566.42,Cash on Delivery,1,08/21/2026,delayed,high cost,normal cost,inefficient
+ORD0363,05/05/2026,WH-Hyderabad,Ahmedabad,Hyderabad,Furniture,Van,Partner A,597,3,3,0,Delivered,504.32,22715.47,UPI,4,05/08/2026,delayed,normal cost,high cost,efficient
+ORD0364,07/11/2026,WH-Bengaluru,Hyderabad,Delhi,Electronics,Van,Partner B,1034,5,8,3,Delivered,1514.22,13528.04,Prepaid,2,07/19/2026,delayed,high cost,high cost,inefficient
+ORD0365,10/26/2026,WH-Hyderabad,Hyderabad,Mumbai,Beauty,Van,Partner B,862,4,3,-1,Delivered,1641.75,22495.72,Card,2,10/29/2026,delayed,high cost,high cost,efficient
+ORD0366,05/27/2026,WH-Delhi,Ahmedabad,Madurai,Clothing,Bike,In-house,971,4,6,2,Delivered,848.03,18161.04,Cash on Delivery,1,06/02/2026,delayed,normal cost,high cost,inefficient
+ORD0367,06/05/2026,WH-Chennai,Ahmedabad,Bengaluru,Books,Bike,In-house,130,2,3,1,Delivered,304.18,2868.91,Prepaid,2,06/08/2026,delayed,normal cost,normal cost,inefficient
+ORD0368,07/24/2026,WH-Chennai,Chennai,Delhi,Clothing,Bike,Partner B,547,2,3,1,Delivered,523.43,14296.87,Cash on Delivery,2,07/27/2026,delayed,normal cost,high cost,inefficient
+ORD0369,10/20/2026,WH-Bengaluru,Hyderabad,Coimbatore,Clothing,Bike,In-house,570,3,3,0,Delivered,645.64,21850.57,Prepaid,3,10/23/2026,delayed,normal cost,high cost,efficient
+ORD0370,08/12/2026,WH-Delhi,Ahmedabad,Kolkata,Beauty,Van,Partner B,53,1,2,1,Delayed,151.73,21736.83,Prepaid,1,08/14/2026,delayed,normal cost,high cost,not completed
+ORD0371,09/06/2026,WH-Chennai,Bengaluru,Delhi,Furniture,Van,In-house,562,3,3,0,Delivered,493.26,5095.35,Card,1,09/09/2026,delayed,normal cost,normal cost,efficient
+ORD0372,05/18/2026,WH-Delhi,Delhi,Chennai,Furniture,Bike,In-house,1018,4,5,1,Delayed,1230.45,23989.47,Card,3,05/23/2026,delayed,high cost,high cost,not completed
+ORD0373,07/25/2026,WH-Chennai,Coimbatore,Pune,Groceries,Truck,Partner B,394,2,4,2,Delivered,1079.43,12093.18,UPI,5,07/29/2026,delayed,high cost,high cost,inefficient
+ORD0374,06/02/2026,WH-Chennai,Pune,Ahmedabad,Books,Bike,Partner B,1031,4,5,2,Returned,1835.52,3461.49,Cash on Delivery,3,07/30/2026,returned,high cost,normal cost,not completed
+ORD0375,10/27/2026,WH-Delhi,Hyderabad,Kolkata,Clothing,Van,In-house,1194,5,5,0,Delivered,2113.16,20287.09,Prepaid,1,11/01/2026,delayed,high cost,high cost,efficient
+ORD0376,06/09/2026,WH-Chennai,Hyderabad,Coimbatore,Groceries,Van,Partner C,987,4,3,1,Returned,791.4,3359.22,Cash on Delivery,3,07/15/2026,returned,normal cost,normal cost,not completed
+ORD0377,07/08/2026,WH-Delhi,Chennai,Delhi,Beauty,Bike,Partner B,1058,4,6,2,Delivered,1890.15,23385.24,Prepaid,3,07/14/2026,delayed,high cost,high cost,inefficient
+ORD0378,09/29/2026,WH-Hyderabad,Delhi,Chennai,Books,Bike,In-house,748,4,5,2,Returned,1501.42,21041.41,Prepaid,4,04/03/2026,returned,high cost,high cost,not completed
+ORD0379,04/07/2026,WH-Chennai,Chennai,Madurai,Clothing,Truck,In-house,577,3,2,-1,Delivered,1040.4,20337.02,Prepaid,1,04/09/2026,delayed,high cost,high cost,efficient
+ORD0380,03/12/2026,WH-Delhi,Delhi,Coimbatore,Books,Van,Partner C,422,3,4,1,Delivered,972.51,4776.85,UPI,3,03/16/2026,delayed,normal cost,normal cost,inefficient
+ORD0381,03/13/2026,WH-Bengaluru,Kolkata,Madurai,Furniture,Bike,Partner A,1144,5,6,1,Delivered,1889.59,16571.82,Prepaid,4,03/19/2026,delayed,high cost,high cost,inefficient
+ORD0382,05/23/2026,WH-Chennai,Coimbatore,Delhi,Electronics,Van,In-house,535,2,1,-1,Delivered,920.2,4349.42,Prepaid,4,05/24/2026,delayed,normal cost,normal cost,efficient
+ORD0383,08/06/2026,WH-Chennai,Madurai,Hyderabad,Clothing,Van,In-house,46,1,1,0,Delivered,178.05,22903.11,Cash on Delivery,2,08/07/2026,delayed,normal cost,high cost,efficient
+ORD0384,06/24/2026,WH-Mumbai,Delhi,Bengaluru,Beauty,Van,Partner B,159,2,1,-1,Delivered,309.99,4713.47,Cash on Delivery,4,06/25/2026,delayed,normal cost,normal cost,efficient
+ORD0385,08/22/2026,WH-Mumbai,Coimbatore,Pune,Books,Bike,Partner A,38,1,1,0,Delivered,85.86,21906.83,Card,3,08/23/2026,delayed,normal cost,high cost,efficient
+ORD0386,08/11/2026,WH-Bengaluru,Hyderabad,Bengaluru,Clothing,Van,Partner A,759,4,4,0,Delivered,614.18,12888.85,Prepaid,2,08/15/2026,delayed,normal cost,high cost,efficient
+ORD0387,04/17/2026,WH-Chennai,Delhi,Hyderabad,Electronics,Bike,In-house,464,3,3,0,Delivered,602.85,22573.38,Prepaid,2,04/20/2026,delayed,normal cost,high cost,efficient
+ORD0388,06/20/2026,WH-Bengaluru,Madurai,Coimbatore,Clothing,Bike,In-house,470,2,1,-1,Delivered,615.44,21978.37,Prepaid,4,06/21/2026,delayed,normal cost,high cost,efficient
+ORD0389,05/29/2026,WH-Bengaluru,Pune,Hyderabad,Furniture,Bike,Partner C,672,3,2,-1,Delivered,1259.9,13317.5,UPI,5,05/31/2026,delayed,high cost,high cost,efficient
+ORD0390,01/14/2026,WH-Delhi,Coimbatore,Madurai,Groceries,Van,In-house,880,3,3,2,Cancelled,957.68,3994.87,Card,4,06/01/2026,cancelled,normal cost,normal cost,not completed
+ORD0391,03/12/2026,WH-Hyderabad,Chennai,Ahmedabad,Clothing,Van,In-house,1109,5,2,0,Cancelled,2090.36,13523.91,Cash on Delivery,4,06/02/2026,cancelled,high cost,high cost,not completed
+ORD0392,05/18/2026,WH-Delhi,Madurai,Delhi,Beauty,Bike,Partner C,1045,4,4,0,Delivered,2144.76,3024.46,Prepaid,5,05/22/2026,delayed,high cost,normal cost,efficient
+ORD0393,03/05/2026,WH-Mumbai,Ahmedabad,Kolkata,Books,Bike,Partner A,142,2,2,0,Delivered,341.09,19321.34,Cash on Delivery,3,03/07/2026,delayed,normal cost,high cost,efficient
+ORD0394,05/19/2026,WH-Chennai,Chennai,Hyderabad,Groceries,Van,In-house,559,3,5,2,Delivered,776.73,14827.44,UPI,3,05/24/2026,delayed,normal cost,high cost,inefficient
+ORD0395,03/10/2026,WH-Chennai,Mumbai,Kolkata,Books,Bike,Partner B,526,3,4,1,Delivered,773.22,19391.14,Prepaid,2,03/14/2026,delayed,normal cost,high cost,inefficient
+ORD0396,08/06/2026,WH-Delhi,Ahmedabad,Kolkata,Clothing,Van,Partner B,1011,4,3,-1,Delivered,1911.68,12166.64,Cash on Delivery,3,08/09/2026,delayed,high cost,high cost,efficient
+ORD0397,07/30/2026,WH-Hyderabad,Bengaluru,Chennai,Groceries,Bike,In-house,449,1,1,0,Delivered,620.67,7053.21,Cash on Delivery,5,07/31/2026,delayed,normal cost,normal cost,efficient
+ORD0398,03/27/2026,WH-Delhi,Hyderabad,Chennai,Beauty,Bike,Partner B,579,2,1,-1,Delivered,1174.69,19301.32,Prepaid,4,03/28/2026,delayed,high cost,high cost,efficient
+ORD0399,10/27/2026,WH-Delhi,Hyderabad,Chennai,Furniture,Truck,In-house,340,3,4,1,Delayed,394.48,13955.61,UPI,4,10/31/2026,delayed,normal cost,high cost,not completed
+ORD0400,02/18/2026,WH-Delhi,Coimbatore,Mumbai,Books,Bike,Partner C,533,3,4,1,Delayed,851.39,2114.43,Prepaid,4,02/22/2026,delayed,normal cost,normal cost,not completed
+ORD0401,07/22/2026,WH-Chennai,Kolkata,Pune,Electronics,Van,Partner C,927,3,3,0,Delivered,1099.95,12544.26,Card,4,07/25/2026,delayed,high cost,high cost,efficient
+ORD0402,10/21/2026,WH-Delhi,Madurai,Mumbai,Clothing,Bike,Partner A,270,2,3,1,Delivered,647.66,24668.1,UPI,5,10/24/2026,delayed,normal cost,high cost,inefficient
+ORD0403,09/26/2026,WH-Hyderabad,Hyderabad,Coimbatore,Groceries,Truck,Partner C,141,1,1,0,Delivered,345.64,8247.42,UPI,2,09/27/2026,delayed,normal cost,normal cost,efficient
+ORD0404,05/14/2026,WH-Bengaluru,Kolkata,Pune,Clothing,Truck,Partner B,350,2,2,0,Delivered,445.02,15665.56,Card,1,05/16/2026,delayed,normal cost,high cost,efficient
+ORD0405,04/20/2026,WH-Chennai,Hyderabad,Bengaluru,Beauty,Bike,In-house,545,3,3,0,Delivered,731.85,17321.36,Prepaid,4,04/23/2026,delayed,normal cost,high cost,efficient
+ORD0406,01/01/2026,WH-Chennai,Chennai,Delhi,Electronics,Bike,Partner C,529,2,4,2,Delayed,598.72,7922.56,Card,3,01/05/2026,delayed,normal cost,normal cost,not completed
+ORD0407,07/24/2026,WH-Hyderabad,Bengaluru,Kolkata,Electronics,Truck,Partner C,509,3,3,0,Delivered,626.01,17231.7,UPI,1,07/27/2026,delayed,normal cost,high cost,efficient
+ORD0408,06/23/2026,WH-Chennai,Bengaluru,Pune,Beauty,Bike,Partner C,775,3,3,0,Delivered,785.03,7835.39,Prepaid,4,06/26/2026,delayed,normal cost,normal cost,efficient
+ORD0409,01/12/2026,WH-Mumbai,Bengaluru,Pune,Beauty,Bike,Partner C,172,2,3,1,Delayed,377.64,18494.51,Prepaid,5,01/15/2026,delayed,normal cost,high cost,not completed
+ORD0410,08/07/2026,WH-Delhi,Chennai,Delhi,Clothing,Van,Partner C,880,4,4,0,Delivered,1696.2,10155.25,Cash on Delivery,3,08/11/2026,delayed,high cost,high cost,efficient
+ORD0411,10/22/2026,WH-Bengaluru,Pune,Coimbatore,Books,Van,In-house,420,3,2,2,Returned,679.52,4392.09,Prepaid,5,08/12/2026,returned,normal cost,normal cost,not completed
+ORD0412,05/12/2026,WH-Mumbai,Delhi,Chennai,Electronics,Bike,Partner A,244,2,3,1,Delivered,391.13,13690.9,Prepaid,3,05/15/2026,delayed,normal cost,high cost,inefficient
+ORD0413,04/11/2026,WH-Mumbai,Coimbatore,Madurai,Clothing,Van,Partner A,311,1,3,2,Delivered,782.06,8745.73,Cash on Delivery,4,04/14/2026,delayed,normal cost,normal cost,inefficient
+ORD0414,02/25/2026,WH-Bengaluru,Chennai,Pune,Electronics,Van,In-house,170,1,1,0,Delivered,281.63,2021.79,UPI,2,02/26/2026,delayed,normal cost,normal cost,efficient
+ORD0415,09/18/2026,WH-Delhi,Ahmedabad,Chennai,Clothing,Van,Partner A,1106,4,7,3,Delivered,2591.74,13736.07,Cash on Delivery,5,09/25/2026,delayed,high cost,high cost,inefficient
+ORD0416,04/07/2026,WH-Bengaluru,Delhi,Madurai,Electronics,Truck,Partner A,612,3,4,1,Delivered,1248.83,14348.72,Prepaid,3,04/11/2026,delayed,high cost,high cost,inefficient
+ORD0417,04/30/2026,WH-Delhi,Kolkata,Chennai,Groceries,Bike,In-house,34,1,2,1,Cancelled,63.53,7072.72,Cash on Delivery,5,05/12/2026,cancelled,normal cost,normal cost,not completed
+ORD0418,10/02/2026,WH-Delhi,Hyderabad,Kolkata,Books,Truck,In-house,486,3,1,-2,Delivered,588.25,17192.65,UPI,5,10/03/2026,delayed,normal cost,high cost,efficient
+ORD0419,05/31/2026,WH-Delhi,Mumbai,Hyderabad,Beauty,Bike,Partner A,230,1,2,1,Delayed,366.81,5415.99,UPI,5,06/02/2026,delayed,normal cost,normal cost,not completed
+ORD0420,08/07/2026,WH-Bengaluru,Chennai,Pune,Furniture,Van,Partner A,880,4,4,0,Delivered,1714.73,12815.79,UPI,2,08/11/2026,delayed,high cost,high cost,efficient
+ORD0421,08/05/2026,WH-Delhi,Delhi,Ahmedabad,Groceries,Van,Partner B,656,3,3,0,Delivered,1324.34,10429.2,UPI,2,08/08/2026,delayed,high cost,high cost,efficient
+ORD0422,08/25/2026,WH-Chennai,Coimbatore,Ahmedabad,Furniture,Bike,Partner B,234,2,1,-1,Delivered,330.95,20707.06,UPI,5,08/26/2026,delayed,normal cost,high cost,efficient
+ORD0423,01/05/2026,WH-Bengaluru,Madurai,Mumbai,Clothing,Bike,Partner A,519,3,4,1,Delivered,519.97,16483.91,Cash on Delivery,2,01/09/2026,delayed,normal cost,high cost,inefficient
+ORD0424,08/08/2026,WH-Bengaluru,Chennai,Madurai,Electronics,Bike,Partner C,393,2,3,1,Delayed,731.16,825.7,Cash on Delivery,2,08/11/2026,delayed,normal cost,normal cost,not completed
+ORD0425,10/08/2026,WH-Mumbai,Coimbatore,Madurai,Groceries,Bike,In-house,800,3,4,1,Delivered,1459.05,10977.14,Cash on Delivery,2,10/12/2026,delayed,high cost,high cost,inefficient
+ORD0426,06/05/2026,WH-Delhi,Hyderabad,Delhi,Clothing,Van,Partner A,955,4,5,1,Delayed,991.59,15021.72,Cash on Delivery,1,06/10/2026,delayed,normal cost,high cost,not completed
+ORD0427,09/07/2026,WH-Delhi,Bengaluru,Chennai,Clothing,Van,Partner C,839,4,4,0,Delivered,1297.88,6900.7,Prepaid,2,09/11/2026,delayed,high cost,normal cost,efficient
+ORD0428,06/01/2026,WH-Mumbai,Kolkata,Madurai,Beauty,Van,In-house,861,3,5,2,Delivered,1968.39,17826.63,Prepaid,2,06/06/2026,delayed,high cost,high cost,inefficient
+ORD0429,05/17/2026,WH-Delhi,Hyderabad,Madurai,Books,Van,Partner A,158,2,4,2,Delivered,409.48,18783.47,Cash on Delivery,5,05/21/2026,delayed,normal cost,high cost,inefficient
+ORD0430,04/27/2026,WH-Mumbai,Kolkata,Bengaluru,Clothing,Truck,Partner A,878,3,3,0,Delivered,1072.17,12252.77,Cash on Delivery,5,04/30/2026,delayed,high cost,high cost,efficient
+ORD0431,07/18/2026,WH-Mumbai,Coimbatore,Hyderabad,Beauty,Van,In-house,312,1,1,0,Delivered,633.44,4899.55,UPI,2,07/19/2026,delayed,normal cost,normal cost,efficient
+ORD0432,10/23/2026,WH-Mumbai,Ahmedabad,Pune,Beauty,Van,Partner B,672,2,2,0,Cancelled,1339.95,5888.33,UPI,5,07/20/2026,cancelled,high cost,normal cost,not completed
+ORD0433,03/10/2026,WH-Chennai,Ahmedabad,Hyderabad,Books,Bike,Partner A,527,2,2,0,Delivered,546.12,4187.03,UPI,2,03/12/2026,delayed,normal cost,normal cost,efficient
+ORD0434,01/04/2026,WH-Hyderabad,Mumbai,Chennai,Furniture,Bike,Partner B,392,1,1,0,Delivered,520.68,21851.94,Prepaid,4,01/05/2026,delayed,normal cost,high cost,efficient
+ORD0435,03/04/2026,WH-Delhi,Coimbatore,Madurai,Books,Truck,In-house,373,2,3,1,Delivered,497.95,7853.23,Cash on Delivery,2,03/07/2026,delayed,normal cost,normal cost,inefficient
+ORD0436,03/17/2026,WH-Bengaluru,Bengaluru,Delhi,Groceries,Truck,Partner B,23,2,2,0,Delivered,159.84,4417.64,UPI,2,03/19/2026,delayed,normal cost,normal cost,efficient
+ORD0437,03/07/2026,WH-Hyderabad,Delhi,Kolkata,Beauty,Bike,In-house,325,3,3,0,Delivered,690.15,16356.8,Cash on Delivery,4,03/10/2026,delayed,normal cost,high cost,efficient
+ORD0438,01/24/2026,WH-Hyderabad,Hyderabad,Ahmedabad,Books,Bike,In-house,876,3,5,2,Delayed,1542.98,11076.75,Cash on Delivery,3,01/29/2026,delayed,high cost,high cost,not completed
+ORD0439,07/08/2026,WH-Mumbai,Mumbai,Kolkata,Furniture,Van,In-house,401,2,1,-1,Delivered,378.11,434.55,UPI,2,07/09/2026,delayed,normal cost,normal cost,efficient
+ORD0440,03/12/2026,WH-Mumbai,Bengaluru,Pune,Books,Bike,Partner C,1077,4,3,2,Cancelled,1064.9,8076.76,Prepaid,1,07/10/2026,cancelled,high cost,normal cost,not completed
+ORD0441,06/29/2026,WH-Mumbai,Hyderabad,Madurai,Beauty,Bike,Partner C,1000,4,4,0,Delivered,1684.56,3227.07,Cash on Delivery,2,07/03/2026,delayed,high cost,normal cost,efficient
+ORD0442,06/14/2026,WH-Bengaluru,Ahmedabad,Delhi,Electronics,Bike,In-house,617,3,4,1,Delivered,618.9,23067.55,Cash on Delivery,2,06/18/2026,delayed,normal cost,high cost,inefficient
+ORD0443,03/14/2026,WH-Delhi,Delhi,Mumbai,Books,Bike,Partner A,364,2,2,0,Delivered,427.99,12327.41,Card,3,03/16/2026,delayed,normal cost,high cost,efficient
+ORD0444,02/22/2026,WH-Mumbai,Pune,Kolkata,Groceries,Bike,Partner C,530,2,2,0,Delivered,1112.32,10553.76,Cash on Delivery,1,02/24/2026,delayed,high cost,high cost,efficient
+ORD0445,09/08/2026,WH-Delhi,Mumbai,Delhi,Electronics,Truck,Partner A,447,2,2,0,Delivered,1077.04,21580.17,UPI,4,09/10/2026,delayed,high cost,high cost,efficient
+ORD0446,07/04/2026,WH-Chennai,Coimbatore,Madurai,Groceries,Bike,In-house,274,1,2,1,Returned,616.53,4500.89,UPI,1,09/11/2026,returned,normal cost,normal cost,not completed
+ORD0447,02/05/2026,WH-Chennai,Chennai,Ahmedabad,Furniture,Van,In-house,228,2,2,0,Delivered,480.93,7844.14,UPI,1,02/07/2026,delayed,normal cost,normal cost,efficient
+ORD0448,07/13/2026,WH-Delhi,Pune,Bengaluru,Clothing,Truck,Partner C,268,3,2,-1,Delivered,422.61,12074.37,Prepaid,2,07/15/2026,delayed,normal cost,high cost,efficient
+ORD0449,03/10/2026,WH-Bengaluru,Mumbai,Madurai,Furniture,Van,In-house,860,3,4,1,Delayed,1166.18,20914.87,Card,4,03/14/2026,delayed,high cost,high cost,not completed
+ORD0450,01/16/2026,WH-Chennai,Kolkata,Bengaluru,Electronics,Van,In-house,119,2,3,-2,Cancelled,229,14840.88,Prepaid,1,03/15/2026,cancelled,normal cost,high cost,not completed
+ORD0451,05/26/2026,WH-Mumbai,Ahmedabad,Pune,Clothing,Van,Partner B,164,1,2,1,Delivered,402.86,3322.71,Cash on Delivery,4,05/28/2026,delayed,normal cost,normal cost,inefficient
+ORD0452,09/09/2026,WH-Mumbai,Ahmedabad,Chennai,Clothing,Bike,In-house,896,3,3,0,Delivered,1430.21,13325.78,Prepaid,2,09/12/2026,delayed,high cost,high cost,efficient
+ORD0453,04/13/2026,WH-Chennai,Chennai,Hyderabad,Groceries,Bike,Partner A,1042,5,6,1,Delayed,1842.15,17119.87,UPI,5,04/19/2026,delayed,high cost,high cost,not completed
+ORD0454,10/20/2026,WH-Chennai,Kolkata,Mumbai,Groceries,Van,Partner A,333,2,2,0,Delivered,410.56,4463.2,Prepaid,5,10/22/2026,delayed,normal cost,normal cost,efficient
+ORD0455,04/11/2026,WH-Bengaluru,Ahmedabad,Bengaluru,Books,Bike,Partner A,101,1,1,0,Delivered,262.12,10267.4,Card,2,04/12/2026,delayed,normal cost,high cost,efficient
+ORD0456,03/29/2026,WH-Bengaluru,Chennai,Hyderabad,Electronics,Van,In-house,602,3,1,-2,Delivered,993.16,11196.49,Prepaid,1,03/30/2026,delayed,normal cost,high cost,efficient
+ORD0457,10/20/2026,WH-Delhi,Madurai,Chennai,Beauty,Van,Partner A,1100,5,5,0,Delivered,1194.34,2915.31,UPI,4,10/25/2026,delayed,high cost,normal cost,efficient
+ORD0458,03/29/2026,WH-Bengaluru,Bengaluru,Mumbai,Clothing,Van,Partner B,1085,4,4,0,Delivered,1211.09,2797.74,UPI,2,04/02/2026,delayed,high cost,normal cost,efficient
+ORD0459,01/12/2026,WH-Delhi,Madurai,Pune,Groceries,Truck,Partner B,906,3,4,1,Delayed,1068,16357.27,Cash on Delivery,3,01/16/2026,delayed,high cost,high cost,not completed
+ORD0460,04/21/2026,WH-Mumbai,Hyderabad,Chennai,Clothing,Truck,Partner C,882,3,5,2,Delivered,2186.34,21912.23,Cash on Delivery,5,04/26/2026,delayed,high cost,high cost,inefficient
+ORD0461,10/03/2026,WH-Mumbai,Delhi,Ahmedabad,Beauty,Bike,Partner B,868,3,4,1,Delayed,2097.78,9614.81,Cash on Delivery,5,10/07/2026,delayed,high cost,normal cost,not completed
+ORD0462,06/16/2026,WH-Bengaluru,Madurai,Hyderabad,Furniture,Bike,Partner A,611,3,6,3,Delivered,1156.72,19119.45,Card,2,06/22/2026,delayed,high cost,high cost,inefficient
+ORD0463,09/08/2026,WH-Bengaluru,Chennai,Coimbatore,Furniture,Van,Partner B,672,3,3,0,Delivered,1272.66,24967.71,Prepaid,2,09/11/2026,delayed,high cost,high cost,efficient
+ORD0464,05/08/2026,WH-Mumbai,Ahmedabad,Hyderabad,Groceries,Van,In-house,1168,5,5,0,Delivered,977.09,22969.08,Cash on Delivery,4,05/13/2026,delayed,normal cost,high cost,efficient
+ORD0465,09/13/2026,WH-Hyderabad,Madurai,Mumbai,Books,Bike,In-house,63,1,2,1,Delivered,125.98,8759.21,Card,4,09/15/2026,delayed,normal cost,normal cost,inefficient
+ORD0466,02/18/2026,WH-Bengaluru,Pune,Mumbai,Beauty,Van,Partner B,347,2,4,2,Delivered,486.38,8657.17,Card,5,02/22/2026,delayed,normal cost,normal cost,inefficient
+ORD0467,04/24/2026,WH-Bengaluru,Chennai,Coimbatore,Beauty,Van,Partner B,872,4,3,-1,Returned,1806.88,16529.47,Card,1,02/23/2026,returned,high cost,high cost,not completed
+ORD0468,07/08/2026,WH-Bengaluru,Delhi,Hyderabad,Groceries,Van,Partner B,509,2,2,3,Delivered,559.33,22529.6,Prepaid,4,07/13/2026,delayed,normal cost,high cost,inefficient
+ORD0469,08/24/2026,WH-Bengaluru,Chennai,Madurai,Clothing,Bike,Partner C,42,1,1,0,Delivered,107.05,16342.75,Prepaid,1,08/25/2026,delayed,normal cost,high cost,efficient
+ORD0470,06/25/2026,WH-Chennai,Madurai,Bengaluru,Books,Van,Partner B,274,2,1,-2,Returned,634.71,2378.47,Prepaid,1,08/28/2026,returned,normal cost,normal cost,not completed
+ORD0471,03/05/2026,WH-Bengaluru,Delhi,Mumbai,Electronics,Truck,Partner A,474,2,1,-1,Delivered,718.35,8310.95,Cash on Delivery,3,03/06/2026,delayed,normal cost,normal cost,efficient
+ORD0472,03/02/2026,WH-Bengaluru,Kolkata,Mumbai,Electronics,Van,Partner B,887,4,4,0,Delivered,947.32,5856.01,Cash on Delivery,4,03/06/2026,delayed,normal cost,normal cost,efficient
+ORD0473,06/28/2026,WH-Delhi,Bengaluru,Coimbatore,Electronics,Van,In-house,877,4,5,1,Delivered,1220.79,9773.67,Prepaid,5,07/03/2026,delayed,high cost,normal cost,inefficient
+ORD0474,10/07/2026,WH-Chennai,Bengaluru,Kolkata,Books,Truck,Partner C,1110,4,4,0,Delivered,1586.24,11212.12,UPI,2,10/11/2026,delayed,high cost,high cost,efficient
+ORD0475,06/02/2026,WH-Hyderabad,Madurai,Pune,Electronics,Truck,In-house,257,1,2,1,Delayed,672.59,18534.3,Card,1,06/04/2026,delayed,normal cost,high cost,not completed
+ORD0476,04/16/2026,WH-Chennai,Coimbatore,Pune,Groceries,Bike,Partner A,802,4,4,0,Delivered,834.38,23308.48,UPI,3,04/20/2026,delayed,normal cost,high cost,efficient
+ORD0477,02/10/2026,WH-Bengaluru,Chennai,Kolkata,Beauty,Bike,In-house,827,4,4,0,Delivered,1752.35,19954.68,Prepaid,4,02/14/2026,delayed,high cost,high cost,efficient
+ORD0478,07/09/2026,WH-Chennai,Kolkata,Chennai,Books,Bike,Partner B,731,4,7,3,Delivered,807.17,11411,Prepaid,1,07/16/2026,delayed,normal cost,high cost,inefficient
+ORD0479,04/29/2026,WH-Delhi,Mumbai,Ahmedabad,Beauty,Truck,Partner C,449,2,3,1,Delivered,763.86,18710.66,Prepaid,5,05/02/2026,delayed,normal cost,high cost,inefficient
+ORD0480,04/08/2026,WH-Delhi,Pune,Madurai,Clothing,Truck,In-house,435,2,1,-1,Delivered,628,4487.32,Prepaid,2,04/09/2026,delayed,normal cost,normal cost,efficient
+ORD0481,06/08/2026,WH-Hyderabad,Mumbai,Chennai,Electronics,Van,Partner B,214,2,2,-2,Cancelled,425.23,11835.11,Prepaid,2,04/10/2026,cancelled,normal cost,high cost,not completed
+ORD0482,07/06/2026,WH-Chennai,Bengaluru,Delhi,Furniture,Bike,Partner A,243,2,4,2,Delivered,382.49,16919.67,Prepaid,3,07/10/2026,delayed,normal cost,high cost,inefficient
+ORD0483,03/01/2026,WH-Bengaluru,Bengaluru,Ahmedabad,Beauty,Bike,Partner C,1062,4,4,0,Delivered,1404.43,21030.39,UPI,3,03/05/2026,delayed,high cost,high cost,efficient
+ORD0484,08/11/2026,WH-Delhi,Chennai,Bengaluru,Groceries,Van,Partner A,1155,4,5,1,Delivered,1458.01,24296.51,UPI,3,08/16/2026,delayed,high cost,high cost,inefficient
+ORD0485,03/28/2026,WH-Bengaluru,Ahmedabad,Chennai,Groceries,Bike,Partner B,407,2,2,-1,Returned,529.38,8488.84,Card,2,08/17/2026,returned,normal cost,normal cost,not completed
+ORD0486,04/20/2026,WH-Hyderabad,Kolkata,Chennai,Clothing,Truck,In-house,333,2,1,-1,Delivered,456.51,5054.02,UPI,4,04/21/2026,delayed,normal cost,normal cost,efficient
+ORD0487,04/14/2026,WH-Mumbai,Madurai,Coimbatore,Furniture,Bike,Partner C,401,2,2,0,Delivered,828.43,17531.5,Card,4,04/16/2026,delayed,normal cost,high cost,efficient
+ORD0488,08/04/2026,WH-Mumbai,Pune,Ahmedabad,Furniture,Bike,Partner A,261,2,1,-1,Delivered,407.04,19830.54,UPI,2,08/05/2026,delayed,normal cost,high cost,efficient
+ORD0489,07/23/2026,WH-Hyderabad,Ahmedabad,Chennai,Books,Van,Partner A,505,3,3,0,Delivered,1203.82,22782.71,Prepaid,3,07/26/2026,delayed,high cost,high cost,efficient
+ORD0490,06/29/2026,WH-Mumbai,Delhi,Mumbai,Beauty,Bike,Partner B,363,3,4,1,Delayed,691.27,15771.37,Prepaid,5,07/03/2026,delayed,normal cost,high cost,not completed
+ORD0491,10/21/2026,WH-Bengaluru,Chennai,Kolkata,Electronics,Bike,Partner B,540,3,2,-1,Delivered,970.86,18437.53,Prepaid,4,10/23/2026,delayed,normal cost,high cost,efficient
+ORD0492,05/07/2026,WH-Mumbai,Coimbatore,Bengaluru,Groceries,Bike,In-house,1169,4,4,0,Delivered,1375.11,17857.29,UPI,1,05/11/2026,delayed,high cost,high cost,efficient
+ORD0493,07/09/2026,WH-Chennai,Coimbatore,Chennai,Beauty,Van,In-house,460,2,2,0,Delivered,741.86,4772.51,Prepaid,3,07/11/2026,delayed,normal cost,normal cost,efficient
+ORD0494,04/19/2026,WH-Bengaluru,Mumbai,Hyderabad,Clothing,Truck,Partner B,1154,4,4,0,Delivered,2407.72,10608.64,Prepaid,1,04/23/2026,delayed,high cost,high cost,efficient
+ORD0495,10/25/2026,WH-Delhi,Kolkata,Ahmedabad,Beauty,Truck,Partner B,319,1,3,1,Returned,829.48,9201.7,UPI,2,05/24/2026,returned,normal cost,normal cost,not completed
+ORD0496,06/24/2026,WH-Mumbai,Bengaluru,Ahmedabad,Books,Van,Partner A,700,3,1,-2,Delivered,776.24,14705.2,Cash on Delivery,5,06/25/2026,delayed,normal cost,high cost,efficient
+ORD0497,02/28/2026,WH-Mumbai,Ahmedabad,Kolkata,Books,Van,In-house,139,2,2,-1,Returned,379.48,18799.57,UPI,2,08/17/2026,returned,normal cost,high cost,not completed
+ORD0498,09/14/2026,WH-Mumbai,Delhi,Chennai,Beauty,Bike,In-house,425,2,4,2,Delivered,719.98,10510.06,UPI,4,09/18/2026,delayed,normal cost,high cost,inefficient
+ORD0499,06/12/2026,WH-Bengaluru,Coimbatore,Ahmedabad,Furniture,Truck,Partner B,667,3,2,-1,Delivered,1538.78,24919.73,Prepaid,1,06/14/2026,delayed,high cost,high cost,efficient
+ORD0500,01/20/2026,WH-Mumbai,Mumbai,Chennai,Books,Truck,Partner C,812,4,5,1,Delayed,1148.63,22681.25,UPI,1,01/25/2026,delayed,high cost,high cost,not completed

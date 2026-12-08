@@ -1,0 +1,119 @@
+﻿create database logistics_delivery;
+use logistics_delivery;
+select* from logistics_delivery_project;
+select count(*) as total_orders from logistics_delivery_project;
+select count(*) as delivered_orders from logistics_delivery_project
+where Delivery_Status = "Delivered";
+select count(*) as delayed_orders from logistics_delivery_project
+where delivery_status = "Delayed";
+select count(*) as returned_orders from logistics_delivery_project
+where delivery_status = "Returned";
+select count(*) as cancelled_orders from logistics_delivery_project
+where Delivery_Status = "Cancelled";
+select round( count( case when delivery_status = "Delivered" then 1 end)
+* 100.0 / count(*),2
+)as delivery_success_rate from logistics_delivery_project;
+select round ( avg( actual_delivery_days),2)as avg_delivery_days
+from logistics_delivery_project;
+select round(avg(delay_days),2)as avg_delay_days from logistics_delivery_project
+where Delay_Days>0;
+select round(sum(case when delay_days<=0 then 1 else 0 end )
+* 100.0 / count(*),2) as on_time_delivery_percentage from logistics_delivery_project
+where  delivery_status = "Delivered";
+select Shipping_Cost_INR from logistics_delivery_project limit  10;
+select round(sum(cast(REGEXP_REPLACE(Shipping_Cost_INR,'[^0-9.]','') AS Decimal(10,2))),2)
+as total_shipping_cost from logistics_delivery_project;
+select round(avg(cast(REGEXP_REPLACE(Shipping_Cost_INR,'[^0-9.]','') AS Decimal(10,2))),2)
+as avg_shipping_cost from logistics_delivery_project;
+select round(sum(cast(REGEXP_REPLACE(Order_Value_INR,'[^0-9.]','') AS Decimal(10,2))),2)
+as total_Order_Value from logistics_delivery_project;
+select Destination_City,count(*) AS total_orders,sum(case when  Delivery_Status = "Delivered" then 1 else  0 end ) as
+delivered_orders,sum(case when  Delivery_Status = "Delayed" then 1 else  0 end ) as
+delayed_orders,round(avg(Actual_Delivery_Days),2)as avg_delivery_days
+from logistics_delivery_project group by Destination_City order by delayed_orders desc;
+select Destination_City,count(*) as total_orders
+from logistics_delivery_project group by Destination_City order by  total_orders desc limit 5 ;
+select Delivery_Partner,count(*) AS total_orders,sum(case when  Delivery_Status = "Delivered" then 1 else  0 end ) as
+delivered_orders,sum(case when  Delivery_Status = "Delayed" then 1 else  0 end ) as
+delayed_orders,round(avg(Customer_Rating),2)as avg_customer_rating from logistics_delivery_project
+group by Delivery_Partner order by delivered_orders desc;
+select Vehicle_Type,round(avg(Actual_Delivery_Days),2)as avg_delivery_days,count(*) as
+total_orders from logistics_delivery_project group by Vehicle_Type order by avg_delivery_days asc;
+select Product_Category,count(*)AS total_orders from logistics_delivery_project
+group by Product_Category order by total_orders desc;
+select Product_Category,
+round(sum(cast(REGEXP_REPLACE(Shipping_Cost_INR,'[^0-9.]','') as  decimal ( 12,2))),2)
+as total_shipping_cost from logistics_delivery_project group by product_category
+order by total_shipping_cost desc limit 1 ;
+select
+Customer_Rating,
+COUNT(*) as total_customers
+from logistics_delivery_project
+where Customer_Rating is not null
+group by Customer_Rating
+order by Customer_Rating desc;
+select
+Payment_Method,
+count(*) as  total_orders,
+Round(SUM(CAST(REGEXP_REPLACE(Order_Value_INR, '[^0-9.]', '') as decimal (12,2))), 2) as total_order_value,
+round(AVG(CAST(REGEXP_REPLACE(Order_Value_INR, '[^0-9.]', '') as decimal(12,2))), 2) as  avg_order_value
+from  logistics_delivery_project
+group by Payment_Method
+order by total_order_value desc;
+select
+Destination_City,
+Delivery_Partner,
+Promised_Delivery_Days,
+Actual_Delivery_Days,
+Delay_Days
+from logistics_delivery_project
+where Delay_Days > 0
+order by Delay_Days desc;
+SELECT
+Product_Category,
+Distance_KM,
+CAST(REGEXP_REPLACE(Shipping_Cost_INR, '[^0-9.]', '') AS DECIMAL(12,2)) AS shipping_cost
+FROM logistics_delivery_project
+WHERE CAST(REGEXP_REPLACE(Shipping_Cost_INR, '[^0-9.]', '') AS DECIMAL(12,2)) >
+(
+SELECT AVG(CAST(REGEXP_REPLACE(Shipping_Cost_INR, '[^0-9.]', '') AS DECIMAL(12,2)))
+FROM logistics_delivery_project
+)
+ORDER BY shipping_cost DESC;
+SELECT
+Destination_City,
+Product_Category,
+CAST(REGEXP_REPLACE(Order_Value_INR, '[^0-9.]', '') AS DECIMAL(12,2)) AS order_value
+FROM logistics_delivery_project
+ORDER BY order_value DESC
+LIMIT 10;
+SELECT
+DATE_FORMAT(Order_Date, '%Y-%m') AS order_month,
+COUNT(*) AS total_orders,
+SUM(CASE WHEN Delivery_Status = 'Delivered' THEN 1 ELSE 0 END) AS delivered_orders,
+SUM(CASE WHEN Delivery_Status = 'Delayed' THEN 1 ELSE 0 END) AS delayed_orders,
+ROUND(AVG(Actual_Delivery_Days), 2) AS avg_delivery_days,
+ROUND(SUM(CAST(REGEXP_REPLACE(Shipping_Cost_INR, '[^0-9.]', '') AS DECIMAL(12,2))), 2) AS total_shipping_cost
+FROM logistics_delivery_project
+GROUP BY DATE_FORMAT(Order_Date, '%Y-%m')
+ORDER BY order_month;
+WITH partner_performance AS (
+SELECT
+Delivery_Partner,
+COUNT(*) AS total_orders,
+SUM(CASE WHEN Delivery_Status = 'Delivered' THEN 1 ELSE 0 END) AS delivered_orders,
+SUM(CASE WHEN Delivery_Status = 'Delivered'
+AND Delay_Days <= 0 THEN 1 ELSE 0 END) AS on_time_orders
+FROM logistics_delivery_project
+GROUP BY Delivery_Partner
+)
+SELECT
+Delivery_Partner,
+total_orders,
+delivered_orders,
+on_time_orders,
+ROUND(on_time_orders * 100.0 / NULLIF(delivered_orders, 0), 2) AS on_time_percentage,
+DENSE_RANK() OVER (
+ORDER BY on_time_orders * 100.0 / NULLIF(delivered_orders, 0) DESC
+) AS partner_rank
+FROM partner_performance;
